@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#f7fbfc">
+<meta name="theme-color" content="#FAF8F7">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -18,52 +18,53 @@
 <style>
   /* Google Material Design 3 Token System — Calm Deep Ocean Teal & Airy Surfaces */
   :root {
-    --md-primary: #155e75;
-    --md-primary-hover: #0e4a5d;
-    --md-primary-container: #cef2f0;
-    --md-on-primary-container: #072c38;
-    --md-secondary: #34d5d0;
-    --md-tertiary: #ff7eb6;
-    --md-tertiary-container: #ffe4ef;
-    --md-on-tertiary-container: #5c1033;
+    --md-primary: #1B6B72;
+    --md-primary-hover: #14545A;
+    --md-primary-container: #D9F0F0;
+    --md-on-primary-container: #0C383C;
+    --md-secondary: #6CBAB9;
+    --md-tertiary: #C45B84;
+    --md-tertiary-text: #9A3D63;
+    --md-tertiary-container: #FCECF2;
+    --md-on-tertiary-container: #6A2340;
 
-    --md-surface: #ffffff;
-    --md-surface-dim: #f7fbfc;
-    --md-surface-container-low: #edf6f8;
-    --md-surface-container: #e2f1f4;
-    --md-surface-container-high: #d7eaee;
-    --md-on-surface: #0f172a;
-    --md-on-surface-variant: #475569;
-    --md-outline: #94a3b8;
-    --md-outline-variant: #d6e4e8;
+    --md-surface: #FFFFFF;
+    --md-surface-dim: #FAF8F7;
+    --md-surface-container-low: #F1F7F7;
+    --md-surface-container: #EBF7F7;
+    --md-surface-container-high: #D9F0F0;
+    --md-on-surface: #1F2E32;
+    --md-on-surface-variant: #4F6368;
+    --md-outline: #9FB5B8;
+    --md-outline-variant: #DFE8E8;
 
-    /* Semantic Traffic-Light & M3 Tonal Containers */
-    --g-blue: #155e75;
-    --g-blue-soft: #e6f4f7;
-    --g-green: #137333;
-    --g-green-soft: #e6f4ea;
-    --g-green-border: #b8dfc3;
-    --g-amber: #9a5200;
-    --g-amber-soft: #fef7e0;
-    --g-amber-border: #f8d775;
-    --g-red: #b3261e;
-    --g-red-soft: #fce8e6;
-    --g-red-border: #f5bcb7;
+    /* Softened Semantic Traffic-Light & Tonal Containers */
+    --g-blue: #1B6B72;
+    --g-blue-soft: #EBF7F7;
+    --g-green: #226E5B;
+    --g-green-soft: #E7F5F0;
+    --g-green-border: #BFE4D7;
+    --g-amber: #9E601B;
+    --g-amber-soft: #FEF6EB;
+    --g-amber-border: #F6DDBB;
+    --g-red: #B94456;
+    --g-red-soft: #FDECEE;
+    --g-red-border: #F5C6CE;
 
-    --navy: #0f172a;
-    --ink: #0f172a;
-    --muted: #475569;
-    --gold-border: #b5dfe5;
-    --sage: #137333;
-    --sage-bg: #e6f4ea;
-    --sage-border: #b8dfc3;
+    --navy: #1F2E32;
+    --ink: #1F2E32;
+    --muted: #4F6368;
+    --gold-border: #BFE2E3;
+    --sage: #226E5B;
+    --sage-bg: #E7F5F0;
+    --sage-border: #BFE4D7;
 
     --radius-sm: 12px;
     --radius: 20px;
     --radius-lg: 28px;
     --radius-pill: 9999px;
-    --elev-1: 0 1px 2px rgba(15, 23, 42, 0.08), 0 1px 3px 1px rgba(15, 23, 42, 0.04);
-    --elev-2: 0 3px 10px 2px rgba(15, 23, 42, 0.08), 0 1px 3px rgba(15, 23, 42, 0.08);
+    --elev-1: 0 1px 2px rgba(31, 46, 50, 0.06), 0 1px 3px 1px rgba(31, 46, 50, 0.03);
+    --elev-2: 0 3px 10px 2px rgba(31, 46, 50, 0.07), 0 1px 3px rgba(31, 46, 50, 0.06);
     --font-display: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --font-body: "Roboto", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     --font-mono: "Roboto Mono", "SF Mono", Menlo, monospace;
@@ -104,7 +105,7 @@
     left: 0;
     right: 0;
     height: 4px;
-    background: linear-gradient(90deg, #4285F4 0%, #4285F4 25%, #EA4335 25%, #EA4335 50%, #FBBC04 50%, #FBBC04 75%, #34A853 75%, #34A853 100%);
+    background: linear-gradient(90deg, #1B6B72 0%, #6CBAB9 36%, #D985A6 72%, #F3C2D6 100%);
     z-index: 120;
     pointer-events: none;
   }
@@ -124,7 +125,7 @@
   .hero {
     position: relative;
     overflow: hidden;
-    background: linear-gradient(180deg, #ffffff 0%, #edf6f8 100%);
+    background: linear-gradient(180deg, #FFFFFF 0%, #F1F7F7 60%, #FCF3F6 100%);
     color: var(--md-on-surface);
     padding: 34px 16px 26px;
     border-bottom: 1px solid var(--md-outline-variant);
@@ -146,7 +147,7 @@
     height: 340px;
     top: -120px;
     right: -80px;
-    background: radial-gradient(circle, #cef2f0 0%, rgba(206, 242, 240, 0) 70%);
+    background: radial-gradient(circle, #CFECEB 0%, rgba(207, 236, 235, 0) 70%);
     animation: auraDriftA 11s ease-in-out infinite alternate;
   }
 
@@ -155,7 +156,7 @@
     height: 300px;
     bottom: -130px;
     left: -90px;
-    background: radial-gradient(circle, #ffe4ef 0%, rgba(255, 228, 239, 0) 70%);
+    background: radial-gradient(circle, #F8DCE8 0%, rgba(248, 220, 232, 0) 70%);
     animation: auraDriftB 13s ease-in-out infinite alternate;
   }
 
@@ -298,12 +299,12 @@
   .btn-gold {
     background: var(--md-primary);
     color: #ffffff;
-    box-shadow: 0 1px 3px rgba(21, 94, 117, 0.28);
+    box-shadow: 0 1px 3px rgba(27, 107, 114, 0.28);
   }
 
   .btn-gold:hover {
     background: var(--md-primary-hover);
-    box-shadow: 0 2px 8px rgba(21, 94, 117, 0.34);
+    box-shadow: 0 2px 8px rgba(27, 107, 114, 0.34);
   }
 
   .btn-ghost {
@@ -408,7 +409,7 @@
   }
 
   .nav-pill:hover {
-    background: rgba(237, 246, 248, 0.9);
+    background: rgba(241, 247, 247, 0.9);
     color: var(--md-on-surface);
     text-decoration: none;
   }
@@ -501,14 +502,14 @@
   }
 
   .card.gold {
-    background: var(--g-amber-soft);
-    border: 1px solid var(--g-amber-border);
+    background: #FCECF2;
+    border: 1px solid #F3CADB;
     box-shadow: none;
   }
 
   .card.ice {
     background: var(--md-surface-container-low);
-    border: 1px solid #c5e2e8;
+    border: 1px solid #BFE2E3;
     box-shadow: none;
   }
 
@@ -520,7 +521,7 @@
 
   .card.blush {
     background: var(--md-tertiary-container);
-    border: 1px solid #f7bdd7;
+    border: 1px solid #F3CADB;
     box-shadow: none;
   }
 
@@ -581,7 +582,7 @@
 
   .badge.gold { background: var(--md-primary); }
   .badge.sage { background: var(--g-green); }
-  .badge.rose { background: #be185d; }
+  .badge.rose { background: #9A3D63; }
 
   .tag {
     display: inline-block;
@@ -596,9 +597,9 @@
   }
 
   .card.gold .tag {
-    background: #ffffff;
-    color: var(--g-amber);
-    border: 1px solid var(--g-amber-border);
+    background: #FFFFFF;
+    color: #6A2340;
+    border: 1px solid #F3CADB;
   }
 
   .card.sage .tag {
@@ -616,7 +617,7 @@
   .card.blush .tag {
     background: #ffffff;
     color: var(--md-on-tertiary-container);
-    border: 1px solid #f7bdd7;
+    border: 1px solid #F3CADB;
   }
 
   /* Icon Boxes & Logos */
@@ -675,7 +676,7 @@
     line-height: 1.35;
     color: var(--md-primary);
     background: var(--g-blue-soft);
-    border: 1px solid #c0e2e8;
+    border: 1px solid #BFE2E3;
     border-radius: 6px;
     padding: 1px 7px;
     white-space: nowrap;
@@ -736,7 +737,7 @@
   }
 
   .tl-card.tl-red { background: var(--g-red-soft); border-color: var(--g-red-border); border-top: 4px solid var(--g-red); }
-  .tl-card.tl-amber { background: var(--g-amber-soft); border-color: var(--g-amber-border); border-top: 4px solid #d97706; }
+  .tl-card.tl-amber { background: var(--g-amber-soft); border-color: var(--g-amber-border); border-top: 4px solid #B87A35; }
   .tl-card.tl-green { background: var(--g-green-soft); border-color: var(--g-green-border); border-top: 4px solid var(--g-green); }
 
   .tl-pill {
@@ -766,7 +767,7 @@
 
   .tl-card ul.clean li { font-size: 13.6px; margin-bottom: 7px; }
   .tl-red ul.clean li::before { background: var(--g-red); }
-  .tl-amber ul.clean li::before { background: #d97706; }
+  .tl-amber ul.clean li::before { background: #B87A35; }
   .tl-green ul.clean li::before { background: var(--g-green); }
 
   /* Tables (Clean Sentence Case) */
@@ -838,7 +839,7 @@
 
   .tool-card.featured {
     border: 2px solid var(--md-primary);
-    background: linear-gradient(180deg, #edf8f9 0%, #ffffff 40%);
+    background: linear-gradient(180deg, #EBF7F7 0%, #FFFFFF 42%);
   }
 
   .tool-head { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; }
@@ -850,7 +851,7 @@
   /* Copyable Prompt Box */
   .prompt-box {
     background: var(--md-surface-container-low);
-    border: 1px solid #c0e2e8;
+    border: 1px solid #BFE2E3;
     border-radius: 14px;
     padding: 14px;
     margin-top: 12px;
@@ -941,7 +942,7 @@
 
   .picker-result {
     background: #ffffff;
-    border: 1px solid #c0e2e8;
+    border: 1px solid #BFE2E3;
     border-radius: 16px;
     padding: 16px;
     transition: opacity 0.22s var(--md-ease-emphasized), transform 0.22s var(--md-ease-emphasized);
@@ -1048,7 +1049,7 @@
 
   /* Shortcuts Box (Deep Midnight Slate M3 Inverse Surface) */
   .shortcuts-box {
-    background: #0f172a;
+    background: #183137;
     color: #ffffff;
     border-radius: var(--radius);
     padding: 18px;
@@ -1058,7 +1059,7 @@
   }
 
   .sc-label { font-size: 12px; color: #cbd5e1; margin-bottom: 3px; }
-  .sc-keys { font-family: var(--font-mono); font-size: 12.2px; font-weight: 500; color: #34d5d0; word-break: break-word; }
+  .sc-keys { font-family: var(--font-mono); font-size: 12.2px; font-weight: 500; color: #8FD4D3; word-break: break-word; }
 
   /* M3 Expansion Panels */
   details.accordion {
@@ -1103,7 +1104,7 @@
     left: 50%;
     bottom: 24px;
     transform: translateX(-50%) translateY(90px);
-    background: #0f172a;
+    background: #183137;
     color: #ffffff;
     font-family: var(--font-display);
     font-size: 13.5px;
@@ -1218,7 +1219,7 @@
     inset: 0 auto 0 0;
     width: 45%;
     border-radius: 99px;
-    background: linear-gradient(90deg, #155e75, #34d5d0, #ff7eb6);
+    background: linear-gradient(90deg, #1B6B72, #6CBAB9, #D985A6, #F3C2D6);
     animation: loaderSlide 1.1s var(--md-ease-emphasized) infinite;
   }
 
@@ -1235,7 +1236,7 @@
     width: 100%;
     aspect-ratio: 16 / 9;
     overflow: hidden;
-    background: #f5f2eb;
+    background: #F6F2F1;
   }
 
   .art-stage-inner {
@@ -1250,7 +1251,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    background: linear-gradient(90deg, #edf6f8 25%, #e2f1f4 50%, #edf6f8 75%);
+    background: linear-gradient(90deg, #F1F7F7 25%, #e2f1f4 50%, #F1F7F7 75%);
     background-size: 200% 100%;
     transition: opacity 0.45s var(--md-ease-decel);
   }
@@ -1385,9 +1386,9 @@
   body.is-ready .logo-chip:nth-child(5) { transition-delay: 0.42s; }
 
   @media (hover: hover) {
-    .logo-chip:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 4px 10px rgba(21, 94, 117, 0.14); }
+    .logo-chip:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 4px 10px rgba(27, 107, 114, 0.14); }
     .logo-chip:hover img { transform: rotate(-6deg) scale(1.1); transition: transform 0.24s var(--md-ease-spring); }
-    .tool-card:hover, .mini-card:hover { transform: translateY(-2px); box-shadow: var(--elev-2); border-color: #93cfd8; }
+    .tool-card:hover, .mini-card:hover { transform: translateY(-2px); box-shadow: var(--elev-2); border-color: #A8D5D6; }
     .card:hover .icon-box, .mini-card:hover .icon-box, .tool-card:hover .tool-logo, .mini-card:hover .mini-logo {
       transform: scale(1.07) translateY(-1px);
       transition: transform 0.25s var(--md-ease-spring);
@@ -1428,9 +1429,9 @@
   .svg-step-3 { animation-delay: 3.2s; }
   .svg-step-4 { animation-delay: 4.8s; }
   @keyframes stepWave {
-    0%, 100% { transform: translateY(0) scale(1); filter: drop-shadow(0 0 0 rgba(21,94,117,0)); }
-    10%, 20% { transform: translateY(-2.5px) scale(1.025); filter: drop-shadow(0 3px 6px rgba(21,94,117,0.18)); }
-    30% { transform: translateY(0) scale(1); filter: drop-shadow(0 0 0 rgba(21,94,117,0)); }
+    0%, 100% { transform: translateY(0) scale(1); filter: drop-shadow(0 0 0 rgba(27,107,114,0)); }
+    10%, 20% { transform: translateY(-2.5px) scale(1.025); filter: drop-shadow(0 3px 6px rgba(27,107,114,0.16)); }
+    30% { transform: translateY(0) scale(1); filter: drop-shadow(0 0 0 rgba(27,107,114,0)); }
   }
 
   .svg-timeline-bead { animation: timelineGlide 5.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
@@ -1469,15 +1470,16 @@
     font-size: 12px;
     font-weight: 500;
     color: var(--md-on-primary-container);
-    background: var(--md-primary-container);
-    border: 1px solid #96deda;
+    background: #FCECF2;
+    color: #6A2340;
+    border: 1px solid #F3CADB;
     padding: 4px 12px;
     border-radius: var(--radius-pill);
     cursor: pointer;
     user-select: none;
     transition: transform 0.15s ease, background 0.15s ease;
   }
-  .demo-live-badge:hover { background: #b8ece9; }
+  .demo-live-badge:hover { background: #F7DAE6; }
   .demo-live-badge:active { transform: scale(0.96); }
   .demo-live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--g-green); animation: dotLive 1.5s ease-in-out infinite; }
 
@@ -1534,7 +1536,7 @@
   .read-progress-fill {
     height: 100%;
     width: 0%;
-    background: linear-gradient(90deg, #155e75 0%, #34d5d0 55%, #ff7eb6 100%);
+    background: linear-gradient(90deg, #1B6B72 0%, #6CBAB9 38%, #D985A6 74%, #F3C2D6 100%);
     transition: width 0.14s linear;
   }
 
@@ -1565,7 +1567,7 @@
     border-radius: 16px;
     background: var(--md-primary-container);
     color: var(--md-on-primary-container);
-    border: 1px solid #96deda;
+    border: 1px solid #BFE2E3;
     box-shadow: var(--elev-2);
     display: inline-flex;
     align-items: center;
@@ -1579,7 +1581,7 @@
   }
 
   .m3-fab.visible { opacity: 1; transform: translateY(0) scale(1); pointer-events: auto; }
-  .m3-fab:hover { background: #b8ece9; }
+  .m3-fab:hover { background: #C5E8E8; }
   .m3-fab:active { transform: scale(0.94); }
 
   @media (prefers-reduced-motion: reduce) {
@@ -1621,58 +1623,58 @@
     <figure class="hero-art">
       <div class="art-stage">
         <div class="art-stage-inner">
-          <img src="./images/hero-therapist-studio.jpg" width="1200" height="675" decoding="async" fetchpriority="high" alt="Editorial illustration of a sunlit Irish counselling studio desk moving from scattered admin notes on the left to a calm laptop, herbal tea, sage plant, balanced weekly calendar, privacy shield, and gentle upward client-growth curve on the right">
+          <img src="./images/hero-therapist-studio.jpg" width="1200" height="675" decoding="async" fetchpriority="high" alt="Editorial illustration of a sunlit Irish therapy room sanctuary with dusty-pink armchair, potted eucalyptus, light-oak desk, slate-teal laptop, herbal tea mug, floating weekly calendar, seafoam confidentiality shield, and gentle dusty-rose growth curve">
           <svg class="art-overlay" id="overlayHero" viewBox="0 0 1200 675" aria-hidden="true">
             <defs>
               <linearGradient id="heroStreamGrad" x1="0%" y1="50%" x2="100%" y2="50%">
-                <stop offset="0%" stop-color="#c9963b" stop-opacity="0"/>
-                <stop offset="50%" stop-color="#c9963b" stop-opacity="0.82"/>
-                <stop offset="100%" stop-color="#155e75" stop-opacity="0"/>
+                <stop offset="0%" stop-color="#D985A6" stop-opacity="0"/>
+                <stop offset="50%" stop-color="#6CBAB9" stop-opacity="0.82"/>
+                <stop offset="100%" stop-color="#1B6B72" stop-opacity="0"/>
               </linearGradient>
-              <path id="heroDataArc" d="M 330 435 C 480 335, 610 340, 745 395"/>
-              <path id="heroGrowthArc" d="M 989 236 L 1014 209 L 1043 217 L 1068 194 L 1088 160"/>
+              <path id="heroDataArc" d="M 604 424 C 655 378, 705 376, 758 395"/>
+              <path id="heroGrowthArc" d="M 994 237 L 1028 214 L 1066 198 L 1102 160"/>
             </defs>
-            <!-- Soft glowing stream from scattered admin notes to the laptop -->
-            <use href="#heroDataArc" fill="none" stroke="url(#heroStreamGrad)" stroke-width="3" class="ill-flow-slow" opacity="0.68"/>
-            <circle r="4.5" fill="#c9963b" opacity="0.92">
+            <!-- Soft glowing serenity breeze from bud vase toward laptop -->
+            <use href="#heroDataArc" fill="none" stroke="url(#heroStreamGrad)" stroke-width="2.6" class="ill-flow-slow" opacity="0.62"/>
+            <circle r="4" fill="#D985A6" opacity="0.88">
               <animateMotion dur="3.6s" repeatCount="indefinite"><mpath href="#heroDataArc"/></animateMotion>
             </circle>
-            <circle r="3.5" fill="#34d5d0" opacity="0.88">
+            <circle r="3.5" fill="#6CBAB9" opacity="0.88">
               <animateMotion dur="3.6s" begin="1.8s" repeatCount="indefinite"><mpath href="#heroDataArc"/></animateMotion>
             </circle>
 
-            <!-- Subtle living lines inside the angled laptop screen quad (center 846,425) -->
-            <g transform="rotate(4.5 846 425)" opacity="0.68">
-              <circle cx="768" cy="378" r="3.8" fill="#2f6f55" class="svg-dot-live"/>
-              <rect x="780" y="375" width="64" height="4.8" rx="2.4" fill="#155e75" opacity="0.55"/>
-              <rect x="765" y="395" width="152" height="5" rx="2.5" fill="#155e75" opacity="0.32" class="ill-type-line"/>
-              <rect x="765" y="411" width="124" height="5" rx="2.5" fill="#155e75" opacity="0.32" class="ill-type-line ill-type-2"/>
-              <rect x="765" y="427" width="142" height="5" rx="2.5" fill="#34d5d0" opacity="0.55" class="ill-type-line ill-type-3"/>
-              <rect x="765" y="443" width="96" height="5" rx="2.5" fill="#2f6f55" opacity="0.45" class="ill-type-line ill-type-4"/>
-              <rect x="765" y="463" width="46" height="9" rx="4.5" fill="#155e75" opacity="0.72"/>
-              <rect x="819" y="463" width="52" height="9" rx="4.5" fill="#2f6f55" opacity="0.68"/>
+            <!-- Subtle living lines inside the angled warm-ivory laptop screen quad (center 850,425) -->
+            <g transform="rotate(4.5 850 425)" opacity="0.72">
+              <circle cx="774" cy="378" r="3.8" fill="#226E5B" class="svg-dot-live"/>
+              <rect x="786" y="375" width="66" height="4.8" rx="2.4" fill="#1B6B72" opacity="0.52"/>
+              <rect x="772" y="395" width="150" height="5" rx="2.5" fill="#1B6B72" opacity="0.30" class="ill-type-line"/>
+              <rect x="772" y="411" width="124" height="5" rx="2.5" fill="#C45B84" opacity="0.35" class="ill-type-line ill-type-2"/>
+              <rect x="772" y="427" width="142" height="5" rx="2.5" fill="#6CBAB9" opacity="0.52" class="ill-type-line ill-type-3"/>
+              <rect x="772" y="443" width="96" height="5" rx="2.5" fill="#226E5B" opacity="0.42" class="ill-type-line ill-type-4"/>
+              <rect x="772" y="463" width="46" height="9" rx="4.5" fill="#1B6B72" opacity="0.72"/>
+              <rect x="826" y="463" width="52" height="9" rx="4.5" fill="#C45B84" opacity="0.68"/>
             </g>
 
-            <!-- Floating weekly calendar subtle slot highlights (box 661,142–781,256) -->
-            <circle cx="698" cy="224" r="7" fill="none" stroke="#2f6f55" stroke-width="2" class="ill-check-seq ill-cs-1"/>
-            <circle cx="730" cy="206" r="7" fill="none" stroke="#2f6f55" stroke-width="2" class="ill-check-seq ill-cs-2"/>
-            <circle cx="762" cy="190" r="7" fill="none" stroke="#c9963b" stroke-width="2" class="ill-check-seq ill-cs-3"/>
-            <circle cx="762" cy="224" r="7" fill="none" stroke="#c9963b" stroke-width="2" class="ill-check-seq ill-cs-4"/>
+            <!-- Floating weekly calendar subtle slot highlights (box 660,144–780,250) -->
+            <circle cx="699" cy="213" r="7" fill="none" stroke="#1B6B72" stroke-width="2" class="ill-check-seq ill-cs-1"/>
+            <circle cx="724" cy="195" r="7" fill="none" stroke="#C45B84" stroke-width="2" class="ill-check-seq ill-cs-2"/>
+            <circle cx="749" cy="213" r="7" fill="none" stroke="#C45B84" stroke-width="2" class="ill-check-seq ill-cs-3"/>
+            <circle cx="724" cy="231" r="7" fill="none" stroke="#226E5B" stroke-width="2" class="ill-check-seq ill-cs-4"/>
 
-            <!-- Pulsing sage confidentiality shield halo (exact center 878,201) -->
-            <circle cx="878" cy="201" r="34" fill="none" stroke="#2f6f55" stroke-width="2.8" class="ill-ring"/>
-            <circle cx="878" cy="201" r="34" fill="none" stroke="#6e9c87" stroke-width="2" class="ill-ring ill-ring-d1"/>
+            <!-- Pulsing seafoam confidentiality shield halo (exact center 875,200) -->
+            <circle cx="875" cy="200" r="32" fill="none" stroke="#226E5B" stroke-width="2.6" class="ill-ring"/>
+            <circle cx="875" cy="200" r="32" fill="none" stroke="#6CBAB9" stroke-width="2" class="ill-ring ill-ring-d1"/>
 
-            <!-- Upward client-growth curve travelling bead (989,236 -> 1088,160) -->
-            <circle r="5.5" fill="#c9963b" opacity="0.95">
+            <!-- Dusty-rose upward client-growth curve travelling bead (994,237 -> 1102,160) -->
+            <circle r="5.2" fill="#C45B84" opacity="0.95">
               <animateMotion dur="3.2s" repeatCount="indefinite"><mpath href="#heroGrowthArc"/></animateMotion>
             </circle>
-            <circle cx="1088" cy="160" r="9" fill="none" stroke="#c9963b" stroke-width="2" class="ill-ring ill-ring-d2"/>
+            <circle cx="1102" cy="160" r="9" fill="none" stroke="#D985A6" stroke-width="2" class="ill-ring ill-ring-d2"/>
 
-            <!-- Herbal tea mug rising steam curls (origin 1024,470) -->
-            <path d="M 1018 468 Q 1011 452, 1019 436 T 1017 408" fill="none" stroke="#b7a99a" stroke-width="2.3" stroke-linecap="round" class="ill-steam"/>
-            <path d="M 1028 466 Q 1035 450, 1027 434 T 1029 406" fill="none" stroke="#b7a99a" stroke-width="2.3" stroke-linecap="round" class="ill-steam ill-steam-2"/>
-            <path d="M 1036 470 Q 1031 456, 1038 442 T 1035 416" fill="none" stroke="#b7a99a" stroke-width="2" stroke-linecap="round" class="ill-steam ill-steam-3"/>
+            <!-- Soft-teal herbal tea mug rising steam curls (rim 1084,460; steam zone 1074..1094, 385..450) -->
+            <path d="M 1078 450 Q 1071 434, 1079 418 T 1077 390" fill="none" stroke="#B7A9A6" stroke-width="2.2" stroke-linecap="round" class="ill-steam"/>
+            <path d="M 1086 448 Q 1093 432, 1085 416 T 1087 386" fill="none" stroke="#B7A9A6" stroke-width="2.2" stroke-linecap="round" class="ill-steam ill-steam-2"/>
+            <path d="M 1093 452 Q 1088 438, 1095 424 T 1092 396" fill="none" stroke="#B7A9A6" stroke-width="1.9" stroke-linecap="round" class="ill-steam ill-steam-3"/>
           </svg>
         </div>
       </div>
@@ -1719,7 +1721,7 @@
       <div class="grid-responsive cols-3" style="margin-top: 10px;">
         <div class="mini-card">
           <div class="icon-box blush">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#be185d" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9A3D63" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
           </div>
           <div class="mini-time">Pain 1 &bull; Ethical Visibility</div>
           <div class="mini-title">Quiet Diary Weeks Without “Salesy” Hype</div>
@@ -1727,7 +1729,7 @@
         </div>
         <div class="mini-card">
           <div class="icon-box">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#155e75" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1B6B72" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
           </div>
           <div class="mini-time">Pain 2 &bull; Admin Fatigue</div>
           <div class="mini-title">Evenings Lost to Practice Paperwork</div>
@@ -1735,7 +1737,7 @@
         </div>
         <div class="mini-card">
           <div class="icon-box sage">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#137333" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#226E5B" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
           </div>
           <div class="mini-time">Pain 3 &bull; Clinical &amp; CPD Overload</div>
           <div class="mini-title">Dense Reading &amp; Rushed Prep</div>
@@ -1753,41 +1755,41 @@
     <figure class="figure-card">
       <div class="art-stage">
         <div class="art-stage-inner">
-          <img src="./images/therapist-tools-ecosystem.jpg" width="1200" height="675" decoding="async" alt="Four editorial icons connected by dotted gold lines: Gemini speech bubble with sparkle, NotebookLM open psychology book with headphones and rising soundwaves, Antigravity open folder with assistant orbs and sage privacy shield, and Nano Banana botanical design frame with paintbrush">
+          <img src="./images/therapist-tools-ecosystem.jpg" width="1200" height="675" decoding="async" alt="Four serene teal and blush editorial icons connected by dotted dusty-rose lines: Gemini speech cloud with blush sparkle, NotebookLM open book with teal and rose headphones and rising soundwaves, Antigravity calm teal folder with pastel orbs and seafoam privacy shield, and Nano Banana eucalyptus frame with rose-gold paintbrush">
           <svg class="art-overlay" id="overlayEco" viewBox="0 0 1200 675" aria-hidden="true">
             <defs>
-              <path id="ecoFlow1" d="M 278 338 L 341 338"/>
-              <path id="ecoFlow2" d="M 576 338 L 639 338"/>
-              <path id="ecoFlow3" d="M 832 338 L 896 338"/>
+              <path id="ecoFlow1" d="M 274 338 L 344 338"/>
+              <path id="ecoFlow2" d="M 564 338 L 634 338"/>
+              <path id="ecoFlow3" d="M 844 338 L 912 338"/>
             </defs>
-            <!-- 1. Gemini speech bubble sparkle star (178,338) & outer sparkles -->
-            <path d="M 178 304 L 185 331 L 212 338 L 185 345 L 178 372 L 171 345 L 144 338 L 171 331 Z" fill="#ffe082" opacity="0.55" class="ill-twinkle"/>
-            <circle cx="252" cy="270" r="7" fill="none" stroke="#c9963b" stroke-width="2" class="ill-twinkle ill-twinkle-2"/>
-            <circle cx="270" cy="297" r="5.5" fill="none" stroke="#c9963b" stroke-width="1.8" class="ill-twinkle ill-twinkle-3"/>
+            <!-- 1. Calm Teal Speech Cloud blush sparkle (176,338) & outer rose stars -->
+            <path d="M 176 306 L 183 331 L 208 338 L 183 345 L 176 370 L 169 345 L 144 338 L 169 331 Z" fill="#F3CADB" opacity="0.62" class="ill-twinkle"/>
+            <circle cx="252" cy="265" r="7" fill="none" stroke="#D985A6" stroke-width="2" class="ill-twinkle ill-twinkle-2"/>
+            <circle cx="100" cy="390" r="6" fill="none" stroke="#D985A6" stroke-width="1.8" class="ill-twinkle ill-twinkle-3"/>
 
-            <!-- 2. NotebookLM 3 rising soundwave arcs centered at x=448 (y=278,263,248) -->
-            <path d="M 426 278 Q 448 263, 470 278" fill="none" stroke="#c9963b" stroke-width="3" stroke-linecap="round" class="ill-wave"/>
-            <path d="M 416 263 Q 448 242, 480 263" fill="none" stroke="#c9963b" stroke-width="3" stroke-linecap="round" class="ill-wave ill-wave-2"/>
-            <path d="M 406 248 Q 448 221, 490 248" fill="none" stroke="#c9963b" stroke-width="2.6" stroke-linecap="round" class="ill-wave ill-wave-3"/>
+            <!-- 2. NotebookLM 3 rising rose soundwave arcs centered at x=448 (y=274,259,244) -->
+            <path d="M 426 274 Q 448 259, 470 274" fill="none" stroke="#D985A6" stroke-width="3" stroke-linecap="round" class="ill-wave"/>
+            <path d="M 416 259 Q 448 238, 480 259" fill="none" stroke="#D985A6" stroke-width="3" stroke-linecap="round" class="ill-wave ill-wave-2"/>
+            <path d="M 406 244 Q 448 217, 490 244" fill="none" stroke="#D985A6" stroke-width="2.6" stroke-linecap="round" class="ill-wave ill-wave-3"/>
 
-            <!-- 3. Antigravity 3 floating orbs (731, 761, 791 at y=268) & sage shield (789,388) -->
-            <circle cx="731" cy="268" r="14" fill="none" stroke="#155e75" stroke-width="2.2" class="ill-ring"/>
-            <circle cx="761" cy="268" r="14" fill="none" stroke="#c9963b" stroke-width="2.2" class="ill-ring ill-ring-d1"/>
-            <circle cx="791" cy="268" r="14" fill="none" stroke="#2f6f55" stroke-width="2.2" class="ill-ring ill-ring-d2"/>
-            <circle cx="789" cy="388" r="28" fill="none" stroke="#2f6f55" stroke-width="2.8" class="ill-ring"/>
+            <!-- 3. Antigravity 3 pastel orbs (716,258; 760,248; 804,264) & seafoam shield (806,386) -->
+            <circle cx="716" cy="258" r="14" fill="none" stroke="#1B6B72" stroke-width="2.2" class="ill-ring"/>
+            <circle cx="760" cy="248" r="14" fill="none" stroke="#C45B84" stroke-width="2.2" class="ill-ring ill-ring-d1"/>
+            <circle cx="804" cy="264" r="14" fill="none" stroke="#6CBAB9" stroke-width="2.2" class="ill-ring ill-ring-d2"/>
+            <circle cx="806" cy="386" r="28" fill="none" stroke="#226E5B" stroke-width="2.6" class="ill-ring"/>
 
-            <!-- 4. Nano Banana paintbrush tip sparkle (1012,428) & botanical shimmer -->
-            <path d="M 1012 416 L 1015 425 L 1024 428 L 1015 431 L 1012 440 L 1009 431 L 1000 428 L 1009 425 Z" fill="#c9963b" class="ill-twinkle ill-twinkle-2"/>
-            <circle cx="966" cy="336" r="18" fill="none" stroke="#6e9c87" stroke-width="2" class="ill-ring ill-ring-d1"/>
+            <!-- 4. Nano Banana rose-gold brush tip sparkle (1038,414) & outer star (1122,297) -->
+            <path d="M 1038 402 L 1041 411 L 1050 414 L 1041 417 L 1038 426 L 1035 417 L 1026 414 L 1035 411 Z" fill="#D985A6" class="ill-twinkle ill-twinkle-2"/>
+            <circle cx="1122" cy="297" r="7" fill="none" stroke="#D985A6" stroke-width="2" class="ill-twinkle ill-twinkle-3"/>
 
-            <!-- Flowing beads across exact dotted gold connectors -->
-            <circle r="4.5" fill="#155e75" opacity="0.92">
+            <!-- Flowing serene beads across exact dotted dusty-rose connectors -->
+            <circle r="4.5" fill="#1B6B72" opacity="0.9">
               <animateMotion dur="1.9s" begin="0s" repeatCount="indefinite"><mpath href="#ecoFlow1"/></animateMotion>
             </circle>
-            <circle r="4.5" fill="#c9963b" opacity="0.92">
+            <circle r="4.5" fill="#C45B84" opacity="0.9">
               <animateMotion dur="1.9s" begin="0.62s" repeatCount="indefinite"><mpath href="#ecoFlow2"/></animateMotion>
             </circle>
-            <circle r="4.5" fill="#2f6f55" opacity="0.92">
+            <circle r="4.5" fill="#6CBAB9" opacity="0.92">
               <animateMotion dur="1.9s" begin="1.24s" repeatCount="indefinite"><mpath href="#ecoFlow3"/></animateMotion>
             </circle>
           </svg>
@@ -1861,55 +1863,55 @@
             <path d="M 0 1 L 10 5 L 0 9 z" fill="#94a3b8"/>
           </marker>
           <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#155e75"/>
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B6B72"/>
           </marker>
           <marker id="arr-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-            <path d="M 0 1 L 10 5 L 0 9 z" fill="#137333"/>
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#226E5B"/>
           </marker>
         </defs>
-        <rect x="6" y="6" width="628" height="62" rx="10" fill="#f8fafc" stroke="#d6e4e8"/>
-        <text x="20" y="24" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#64748b">Regular AI Chat (Manual Copy-Paste Loop)</text>
+        <rect x="6" y="6" width="628" height="62" rx="10" fill="#f8fafc" stroke="#DFE8E8"/>
+        <text x="20" y="24" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#5F747A">Regular AI Chat (Manual Copy-Paste Loop)</text>
         <rect x="20" y="32" width="114" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
-        <text x="77" y="49" text-anchor="middle" font-family="Roboto,sans-serif" font-size="11.2" font-weight="500" fill="#475569">You Copy-Paste</text>
+        <text x="77" y="49" text-anchor="middle" font-family="Roboto,sans-serif" font-size="11.2" font-weight="500" fill="#4F6368">You Copy-Paste</text>
         <line x1="138" y1="45" x2="178" y2="45" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr-grey)"/>
         <rect x="184" y="32" width="138" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
-        <text x="253" y="49" text-anchor="middle" font-family="Roboto,sans-serif" font-size="11.2" font-weight="500" fill="#475569">Single Chat Window</text>
+        <text x="253" y="49" text-anchor="middle" font-family="Roboto,sans-serif" font-size="11.2" font-weight="500" fill="#4F6368">Single Chat Window</text>
         <line x1="326" y1="45" x2="366" y2="45" stroke="#94a3b8" stroke-width="1.8" marker-end="url(#arr-grey)"/>
         <rect x="372" y="32" width="130" height="26" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
-        <text x="437" y="49" text-anchor="middle" font-family="Roboto,sans-serif" font-size="11.2" font-weight="500" fill="#475569">One Generic Reply</text>
-        <text x="514" y="49" font-family="Roboto,sans-serif" font-size="10.8" fill="#64748b">(Repeat every week)</text>
+        <text x="437" y="49" text-anchor="middle" font-family="Roboto,sans-serif" font-size="11.2" font-weight="500" fill="#4F6368">One Generic Reply</text>
+        <text x="514" y="49" font-family="Roboto,sans-serif" font-size="10.8" fill="#5F747A">(Repeat every week)</text>
 
-        <rect x="6" y="78" width="628" height="114" rx="10" fill="#edf6f8" stroke="#b5dfe5"/>
-        <text x="20" y="96" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#155e75">Google Antigravity (Calm Back-Office Workspace — Zero Client Notes Inside)</text>
+        <rect x="6" y="78" width="628" height="114" rx="10" fill="#F1F7F7" stroke="#BFE2E3"/>
+        <text x="20" y="96" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#1B6B72">Google Antigravity (Calm Back-Office Workspace — Zero Client Notes Inside)</text>
 
-        <rect x="20" y="106" width="150" height="22" rx="5" fill="#ffffff" stroke="#b5dfe5"/>
-        <text x="95" y="121" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#0f172a">Website, Bios &amp; Handouts</text>
-        <rect x="20" y="133" width="150" height="22" rx="5" fill="#ffffff" stroke="#b5dfe5"/>
-        <text x="95" y="148" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#0f172a">Enquiry Gmail &amp; Calendar</text>
-        <rect x="20" y="160" width="150" height="22" rx="5" fill="#ffffff" stroke="#b5dfe5"/>
-        <text x="95" y="175" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#0f172a">Walk-and-Talk Voice Ideas</text>
+        <rect x="20" y="106" width="150" height="22" rx="5" fill="#ffffff" stroke="#BFE2E3"/>
+        <text x="95" y="121" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#1F2E32">Website, Bios &amp; Handouts</text>
+        <rect x="20" y="133" width="150" height="22" rx="5" fill="#ffffff" stroke="#BFE2E3"/>
+        <text x="95" y="148" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#1F2E32">Enquiry Gmail &amp; Calendar</text>
+        <rect x="20" y="160" width="150" height="22" rx="5" fill="#ffffff" stroke="#BFE2E3"/>
+        <text x="95" y="175" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#1F2E32">Walk-and-Talk Voice Ideas</text>
 
-        <line x1="174" y1="117" x2="224" y2="136" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
-        <line x1="174" y1="144" x2="224" y2="144" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
-        <line x1="174" y1="171" x2="224" y2="152" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
+        <line x1="174" y1="117" x2="224" y2="136" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
+        <line x1="174" y1="144" x2="224" y2="144" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
+        <line x1="174" y1="171" x2="224" y2="152" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
 
-        <rect x="226" y="108" width="180" height="72" rx="13" fill="none" stroke="#34d5d0" stroke-width="2" class="svg-halo"/>
-        <rect x="230" y="112" width="172" height="64" rx="10" fill="#155e75" stroke="#0e4a5d" stroke-width="1.5"/>
-        <circle cx="244" cy="126" r="3.5" fill="#34d5d0" class="svg-dot-live"/>
+        <rect x="226" y="108" width="180" height="72" rx="13" fill="none" stroke="#6CBAB9" stroke-width="2" class="svg-halo"/>
+        <rect x="230" y="112" width="172" height="64" rx="10" fill="#1B6B72" stroke="#14545A" stroke-width="1.5"/>
+        <circle cx="244" cy="126" r="3.5" fill="#6CBAB9" class="svg-dot-live"/>
         <text x="316" y="135" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13.2" font-weight="600" fill="#ffffff">Antigravity Agents</text>
-        <text x="316" y="152" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#cef2f0">Drafts • Organises • Checks Ethics</text>
+        <text x="316" y="152" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#D9F0F0">Drafts • Organises • Checks Ethics</text>
         <text x="316" y="166" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#ffffff">Strictly draft-only — you approve</text>
 
-        <line x1="406" y1="136" x2="454" y2="117" stroke="#137333" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
-        <line x1="406" y1="144" x2="454" y2="144" stroke="#137333" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
-        <line x1="406" y1="152" x2="454" y2="171" stroke="#137333" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
+        <line x1="406" y1="136" x2="454" y2="117" stroke="#226E5B" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
+        <line x1="406" y1="144" x2="454" y2="144" stroke="#226E5B" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
+        <line x1="406" y1="152" x2="454" y2="171" stroke="#226E5B" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
 
-        <rect x="460" y="106" width="160" height="22" rx="5" fill="#e6f4ea" stroke="#b8dfc3"/>
-        <text x="540" y="121" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#137333">Warm Enquiry Drafts</text>
-        <rect x="460" y="133" width="160" height="22" rx="5" fill="#e6f4ea" stroke="#b8dfc3"/>
-        <text x="540" y="148" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#137333">Blogs, Carousels &amp; GP Intros</text>
-        <rect x="460" y="160" width="160" height="22" rx="5" fill="#e6f4ea" stroke="#b8dfc3"/>
-        <text x="540" y="175" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#137333">Offline HTML Lead Magnets</text>
+        <rect x="460" y="106" width="160" height="22" rx="5" fill="#E7F5F0" stroke="#BFE4D7"/>
+        <text x="540" y="121" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#226E5B">Warm Enquiry Drafts</text>
+        <rect x="460" y="133" width="160" height="22" rx="5" fill="#E7F5F0" stroke="#BFE4D7"/>
+        <text x="540" y="148" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#226E5B">Blogs, Carousels &amp; GP Intros</text>
+        <rect x="460" y="160" width="160" height="22" rx="5" fill="#E7F5F0" stroke="#BFE4D7"/>
+        <text x="540" y="175" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.8" font-weight="500" fill="#226E5B">Offline HTML Lead Magnets</text>
       </svg>
     </div>
 
@@ -1972,43 +1974,43 @@
     <figure class="figure-card">
       <div class="art-stage">
         <div class="art-stage-inner">
-          <img src="./images/therapist-walk-voice.jpg" width="1200" height="675" decoding="async" alt="Editorial illustration of a relaxed Irish woman therapist walking along a sunlit Irish garden path with wireless earbud and smartphone as golden voice waves rise into minimalist calendar, envelope, and idea cards">
+          <img src="./images/therapist-walk-voice.jpg" width="1200" height="675" decoding="async" alt="Editorial illustration of a peaceful Irish woman therapist in a muted-teal knit cardigan strolling along a stone garden path lined with blush-pink wildflowers and lavender as translucent teal-and-blush voice waves rise into floating calendar, envelope, and idea cards">
           <svg class="art-overlay" id="overlayWalk" viewBox="0 0 1200 675" aria-hidden="true">
             <defs>
-              <path id="walkRibbon" d="M 574 540 C 635 465, 585 360, 635 280 C 695 258, 795 248, 755 0"/>
+              <path id="walkRibbon" d="M 542 528 C 606 426, 588 354, 678 244 C 745 190, 818 142, 724 0"/>
             </defs>
-            <!-- Flowing luminous voice stream along the exact golden ribbon -->
-            <use href="#walkRibbon" fill="none" stroke="#c9963b" stroke-width="2.8" class="ill-flow-slow" opacity="0.58"/>
-            <circle r="5" fill="#c9963b" opacity="0.92">
+            <!-- Flowing luminous teal-and-blush voice stream along the exact ribbon spine -->
+            <use href="#walkRibbon" fill="none" stroke="#D985A6" stroke-width="2.6" class="ill-flow-slow" opacity="0.55"/>
+            <circle r="4.8" fill="#D985A6" opacity="0.9">
               <animateMotion dur="4.2s" repeatCount="indefinite"><mpath href="#walkRibbon"/></animateMotion>
             </circle>
-            <circle r="4" fill="#ffffff" opacity="0.9">
+            <circle r="4" fill="#FFFFFF" opacity="0.9">
               <animateMotion dur="4.2s" begin="1.4s" repeatCount="indefinite"><mpath href="#walkRibbon"/></animateMotion>
             </circle>
-            <circle r="4.5" fill="#34d5d0" opacity="0.86">
+            <circle r="4.5" fill="#6CBAB9" opacity="0.9">
               <animateMotion dur="4.2s" begin="2.8s" repeatCount="indefinite"><mpath href="#walkRibbon"/></animateMotion>
             </circle>
 
-            <!-- Wireless earbud audio ripple (exact 392,226) -->
-            <circle cx="392" cy="226" r="10" fill="none" stroke="#c9963b" stroke-width="2.2" class="ill-ring"/>
+            <!-- Wireless earbud gentle audio ripple (exact 381,239) -->
+            <circle cx="381" cy="239" r="10" fill="none" stroke="#6CBAB9" stroke-width="2.2" class="ill-ring"/>
 
-            <!-- Floating Card 1: Weekly Calendar gentle warm glow (center 588,158, tilted -9deg) -->
-            <g transform="rotate(-9 588 158)">
-              <rect x="542" y="118" width="92" height="80" rx="8" fill="#fff8e1" stroke="#c9963b" stroke-width="2" class="ill-card-glow"/>
+            <!-- Floating Card 1: Weekly Calendar gentle warm glow (center 588,156, tilted -7deg) -->
+            <g transform="rotate(-7 588 156)">
+              <rect x="546" y="114" width="84" height="80" rx="8" fill="#FCECF2" stroke="#D985A6" stroke-width="1.8" class="ill-card-glow"/>
             </g>
 
-            <!-- Floating Card 2: Warm Envelope gentle glow (box 674,152–763,259) -->
-            <rect x="680" y="160" width="76" height="90" rx="8" fill="#fff8e1" stroke="#c9963b" stroke-width="2" class="ill-card-glow ill-card-glow-2"/>
+            <!-- Floating Card 2: Warm Envelope gentle glow (box 668,158–760,254) -->
+            <rect x="674" y="164" width="80" height="84" rx="8" fill="#EBF7F7" stroke="#6CBAB9" stroke-width="1.8" class="ill-card-glow ill-card-glow-2"/>
 
-            <!-- Floating Card 3: Glowing Lightbulb idea card halo (bulb center 836,134) -->
-            <circle cx="836" cy="134" r="24" fill="none" stroke="#c9963b" stroke-width="2.4" class="ill-ring ill-ring-d1"/>
-            <path d="M 836 108 L 840 128 L 860 132 L 840 136 L 836 156 L 832 136 L 812 132 L 832 128 Z" fill="#ffe082" opacity="0.52" class="ill-twinkle"/>
+            <!-- Floating Card 3: Glowing Lightbulb idea card halo (bulb center 834,123) -->
+            <circle cx="834" cy="123" r="22" fill="none" stroke="#D985A6" stroke-width="2.2" class="ill-ring ill-ring-d1"/>
+            <path d="M 834 99 L 838 119 L 858 123 L 838 127 L 834 147 L 830 127 L 810 123 L 830 119 Z" fill="#F3CADB" opacity="0.56" class="ill-twinkle"/>
 
-            <!-- Sunlit Irish garden breeze motes -->
-            <circle cx="215" cy="245" r="4" fill="#fff4c2" class="ill-mote"/>
-            <circle cx="315" cy="175" r="3.5" fill="#fff4c2" class="ill-mote ill-mote-2"/>
-            <circle cx="945" cy="205" r="4.5" fill="#fff4c2" class="ill-mote ill-mote-3"/>
-            <circle cx="1040" cy="315" r="3.5" fill="#fff4c2" class="ill-mote ill-mote-4"/>
+            <!-- Soft sunlit blush-ivory garden breeze motes -->
+            <circle cx="215" cy="245" r="4" fill="#FCECF2" class="ill-mote"/>
+            <circle cx="315" cy="175" r="3.5" fill="#D9F0F0" class="ill-mote ill-mote-2"/>
+            <circle cx="945" cy="205" r="4.5" fill="#FCECF2" class="ill-mote ill-mote-3"/>
+            <circle cx="1040" cy="315" r="3.5" fill="#D9F0F0" class="ill-mote ill-mote-4"/>
           </svg>
         </div>
       </div>
@@ -2094,15 +2096,15 @@
       <span class="tag">Beyond Google &bull; Worth Knowing</span>
       <h3>Three High-Value Companion Tools for Irish Therapists</h3>
       <div class="grid-responsive cols-3" style="margin-top: 10px;">
-        <div class="mini-card" style="background: #f7fbfc;">
+        <div class="mini-card" style="background: #FAF8F7;">
           <div class="mini-head"><img class="mini-logo" src="./images/logos/elevenlabs.png" alt="ElevenLabs"><div><div class="mini-time" style="margin:0;">elevenlabs.io</div><div class="mini-title" style="margin:0;">ElevenLabs &amp; ElevenReader</div></div></div>
           <p>Ultra-natural voices (warm Irish/UK accents). Use the <strong>ElevenReader</strong> app to listen word-for-word to psychology journals, modality books, or HSE reports while walking—or record calm non-clinical relaxation audio.</p>
         </div>
-        <div class="mini-card" style="background: #f7fbfc;">
+        <div class="mini-card" style="background: #FAF8F7;">
           <div class="mini-head"><img class="mini-logo" src="./images/logos/perplexity.png" alt="Perplexity"><div><div class="mini-time" style="margin:0;">perplexity.ai</div><div class="mini-title" style="margin:0;">Perplexity</div></div></div>
           <p>Ad-free, source-cited search. Ask a research or policy question and get a crisp summary with clickable links straight to PubMed, APA, <em>HSE.ie</em>, <em>IACP.ie</em>, <em>CORU.ie</em>, or NICE guidelines.</p>
         </div>
-        <div class="mini-card" style="background: #f7fbfc;">
+        <div class="mini-card" style="background: #FAF8F7;">
           <div class="mini-head"><img class="mini-logo" src="./images/logos/gamma.png" alt="Gamma"><div><div class="mini-time" style="margin:0;">gamma.app</div><div class="mini-title" style="margin:0;">Gamma</div></div></div>
           <p>Paste a 1-page Antigravity outline for a corporate burnout talk, Leaving Cert parent evening, or community resilience workshop and get a calm, modern slide deck in under 60 seconds.</p>
         </div>
@@ -2128,44 +2130,44 @@
     <div class="diagram-wrap">
       <div class="diagram-caption">What Happens When You Type “/” in the Message Box</div>
       <svg viewBox="0 0 640 194" role="img" aria-label="Visual mockup of the Antigravity slash command pop-up menu tailored for therapists">
-        <rect x="10" y="8" width="620" height="178" rx="12" fill="#f7fbfc" stroke="#c5e2e8" stroke-width="1.5"/>
-        <rect x="28" y="18" width="424" height="114" rx="10" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-        <rect id="slashHighlight" class="svg-menu-hi" x="34" y="24" width="412" height="21" rx="6" fill="#155e75"/>
+        <rect x="10" y="8" width="620" height="178" rx="12" fill="#FAF8F7" stroke="#BFE2E3" stroke-width="1.5"/>
+        <rect x="28" y="18" width="424" height="114" rx="10" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+        <rect id="slashHighlight" class="svg-menu-hi" x="34" y="24" width="412" height="21" rx="6" fill="#1B6B72"/>
 
         <g class="svg-cmd-row" data-row="0">
           <text x="46" y="39" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#ffffff">/swarm</text>
           <text x="148" y="39" font-family="Roboto,sans-serif" font-size="10.4" fill="#ffffff">Audit website, directory &amp; SEO + @ethics-verifier</text>
         </g>
         <g class="svg-cmd-row" data-row="1">
-          <text x="46" y="60" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#155e75">/automation</text>
-          <text x="148" y="60" font-family="Roboto,sans-serif" font-size="10.4" fill="#475569">Schedule weekday 8 AM enquiry drafts &amp; Friday nudges</text>
+          <text x="46" y="60" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#1B6B72">/automation</text>
+          <text x="148" y="60" font-family="Roboto,sans-serif" font-size="10.4" fill="#4F6368">Schedule weekday 8 AM enquiry drafts &amp; Friday nudges</text>
         </g>
         <g class="svg-cmd-row" data-row="2">
-          <text x="46" y="81" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#155e75">/grill-me</text>
-          <text x="148" y="81" font-family="Roboto,sans-serif" font-size="10.4" fill="#475569">Ask me 5 warm questions before rewriting my profile</text>
+          <text x="46" y="81" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#1B6B72">/grill-me</text>
+          <text x="148" y="81" font-family="Roboto,sans-serif" font-size="10.4" fill="#4F6368">Ask me 5 warm questions before rewriting my profile</text>
         </g>
         <g class="svg-cmd-row" data-row="3">
-          <text x="46" y="102" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#155e75">/run-workflow</text>
-          <text x="148" y="102" font-family="Roboto,sans-serif" font-size="10.4" fill="#475569">Build local GP/HR referral sheet or batch-check handouts</text>
+          <text x="46" y="102" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#1B6B72">/run-workflow</text>
+          <text x="148" y="102" font-family="Roboto,sans-serif" font-size="10.4" fill="#4F6368">Build local GP/HR referral sheet or batch-check handouts</text>
         </g>
         <g class="svg-cmd-row" data-row="4">
-          <text x="46" y="123" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#155e75">/schedule</text>
-          <text x="148" y="123" font-family="Roboto,sans-serif" font-size="10.4" fill="#475569">Set a gentle 48h enquiry check-in or supervision nudge</text>
+          <text x="46" y="123" font-family="Roboto Mono,monospace" font-size="10.2" font-weight="600" fill="#1B6B72">/schedule</text>
+          <text x="148" y="123" font-family="Roboto,sans-serif" font-size="10.4" fill="#4F6368">Set a gentle 48h enquiry check-in or supervision nudge</text>
         </g>
 
         <g class="svg-float">
-          <rect x="466" y="34" width="150" height="82" rx="9" fill="#ffe4ef" stroke="#f7bdd7"/>
-          <text x="541" y="54" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10.5" font-weight="600" fill="#5c1033">No memorising!</text>
-          <text x="541" y="72" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.4" fill="#0f172a">Just type a forward</text>
-          <text x="541" y="87" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.4" fill="#0f172a">slash ( / ) and click</text>
-          <text x="541" y="102" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.4" fill="#0f172a">the helper you want.</text>
+          <rect x="466" y="34" width="150" height="82" rx="9" fill="#FCECF2" stroke="#F3CADB"/>
+          <text x="541" y="54" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10.5" font-weight="600" fill="#6A2340">No memorising!</text>
+          <text x="541" y="72" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.4" fill="#1F2E32">Just type a forward</text>
+          <text x="541" y="87" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.4" fill="#1F2E32">slash ( / ) and click</text>
+          <text x="541" y="102" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.4" fill="#1F2E32">the helper you want.</text>
         </g>
 
-        <rect x="28" y="140" width="588" height="34" rx="9" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-        <text x="44" y="161" font-family="Roboto Mono,monospace" font-size="13" font-weight="600" fill="#155e75">/</text>
-        <rect x="53" y="149" width="2" height="15" rx="1" fill="#155e75" class="svg-caret"/>
-        <text x="61" y="161" font-family="Roboto,sans-serif" font-size="12" fill="#64748b">Pick a helper, then finish your request in warm plain English…</text>
-        <rect x="552" y="146" width="56" height="22" rx="6" fill="#155e75" class="svg-pulse"/>
+        <rect x="28" y="140" width="588" height="34" rx="9" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+        <text x="44" y="161" font-family="Roboto Mono,monospace" font-size="13" font-weight="600" fill="#1B6B72">/</text>
+        <rect x="53" y="149" width="2" height="15" rx="1" fill="#1B6B72" class="svg-caret"/>
+        <text x="61" y="161" font-family="Roboto,sans-serif" font-size="12" fill="#5F747A">Pick a helper, then finish your request in warm plain English…</text>
+        <rect x="552" y="146" width="56" height="22" rx="6" fill="#1B6B72" class="svg-pulse"/>
         <text x="580" y="161" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10.5" font-weight="600" fill="#ffffff">Send</text>
       </svg>
     </div>
@@ -2208,50 +2210,54 @@
     <figure class="figure-card">
       <div class="art-stage">
         <div class="art-stage-inner">
-          <img src="./images/therapist-growth-funnel.jpg" width="1200" height="675" decoding="async" alt="Editorial flow illustration showing golden voice waves, helpful articles, envelopes, and checklist cards sweeping through an ochre-gold funnel into an inviting open doorway, balanced appointment calendar, and sage green privacy shield">
+          <img src="./images/therapist-growth-funnel.jpg" width="1200" height="675" decoding="async" alt="Serene botanical flow illustration showing dusty-pink voice waves, helpful journal pages, and blush envelopes drifting through an arched teal-and-blush botanical sanctuary portal into a softly lit open doorway, balanced weekly calendar, and glowing seafoam privacy shield">
           <svg class="art-overlay" id="overlayFunnel" viewBox="0 0 1200 675" aria-hidden="true">
             <defs>
-              <path id="funIn1" d="M 98 168 C 225 190, 345 235, 465 292"/>
-              <path id="funIn2" d="M 262 304 C 335 312, 400 326, 470 338"/>
-              <path id="funIn3" d="M 125 530 C 250 492, 355 432, 465 385"/>
-              <path id="funOut" d="M 680 338 L 1069 338"/>
+              <path id="funIn1" d="M 78 174 C 215 190, 355 245, 515 322"/>
+              <path id="funIn2" d="M 226 338 C 325 338, 415 338, 520 338"/>
+              <path id="funIn3" d="M 84 560 C 235 510, 370 438, 515 354"/>
+              <path id="funOut" d="M 646 338 L 1070 338"/>
             </defs>
-            <!-- Left swirling voice-wave & article streams sweeping into exact funnel mouth (x=445..520) -->
-            <use href="#funIn1" fill="none" stroke="#c9963b" stroke-width="2.8" class="ill-flow" opacity="0.62"/>
-            <use href="#funIn2" fill="none" stroke="#155e75" stroke-width="2.4" class="ill-flow" opacity="0.48"/>
-            <use href="#funIn3" fill="none" stroke="#c9963b" stroke-width="2.8" class="ill-flow" opacity="0.62"/>
-            <circle r="4.5" fill="#c9963b" opacity="0.92">
-              <animateMotion dur="2.3s" repeatCount="indefinite"><mpath href="#funIn1"/></animateMotion>
+            <!-- Left curving seafoam-and-blush ribbon breezes gliding into the botanical sanctuary portal (560,338) -->
+            <use href="#funIn1" fill="none" stroke="#D985A6" stroke-width="2.6" class="ill-flow" opacity="0.58"/>
+            <use href="#funIn2" fill="none" stroke="#6CBAB9" stroke-width="2.4" class="ill-flow" opacity="0.52"/>
+            <use href="#funIn3" fill="none" stroke="#D985A6" stroke-width="2.6" class="ill-flow" opacity="0.58"/>
+            <circle r="4.5" fill="#D985A6" opacity="0.92">
+              <animateMotion dur="2.5s" repeatCount="indefinite"><mpath href="#funIn1"/></animateMotion>
             </circle>
-            <circle r="4" fill="#34d5d0" opacity="0.9">
-              <animateMotion dur="2.3s" begin="0.8s" repeatCount="indefinite"><mpath href="#funIn2"/></animateMotion>
+            <circle r="4.2" fill="#6CBAB9" opacity="0.92">
+              <animateMotion dur="2.5s" begin="0.85s" repeatCount="indefinite"><mpath href="#funIn2"/></animateMotion>
             </circle>
-            <circle r="4.5" fill="#c9963b" opacity="0.92">
-              <animateMotion dur="2.3s" begin="1.6s" repeatCount="indefinite"><mpath href="#funIn3"/></animateMotion>
+            <circle r="4.5" fill="#D985A6" opacity="0.92">
+              <animateMotion dur="2.5s" begin="1.7s" repeatCount="indefinite"><mpath href="#funIn3"/></animateMotion>
             </circle>
 
-            <!-- Crisp clarity beam & bead exiting funnel spout (680,338 -> 1069,338) -->
-            <use href="#funOut" fill="none" stroke="#2f6f55" stroke-width="3" class="ill-flow-slow" opacity="0.62"/>
-            <circle r="5.5" fill="#2f6f55" opacity="0.94">
+            <!-- Botanical sanctuary portal gentle center radiance (560,338) -->
+            <circle cx="560" cy="338" r="24" fill="none" stroke="#6CBAB9" stroke-width="2.2" class="ill-ring"/>
+            <circle cx="560" cy="338" r="14" fill="none" stroke="#D985A6" stroke-width="2" class="ill-ring ill-ring-d1"/>
+
+            <!-- Calm horizontal clarity beam emerging from portal (646,338 -> 1070,338) -->
+            <use href="#funOut" fill="none" stroke="#226E5B" stroke-width="2.8" class="ill-flow-slow" opacity="0.58"/>
+            <circle r="5.2" fill="#C45B84" opacity="0.94">
               <animateMotion dur="2.8s" repeatCount="indefinite"><mpath href="#funOut"/></animateMotion>
             </circle>
 
-            <!-- Exact 3 horizontal timeline nodes (774, 922, 1069 at y=338) -->
-            <circle cx="774" cy="338" r="11" fill="none" stroke="#c9963b" stroke-width="2.4" class="ill-ring"/>
-            <circle cx="922" cy="338" r="11" fill="none" stroke="#155e75" stroke-width="2.4" class="ill-ring ill-ring-d1"/>
-            <circle cx="1069" cy="338" r="11" fill="none" stroke="#2f6f55" stroke-width="2.4" class="ill-ring ill-ring-d2"/>
+            <!-- Exact 3 horizontal dusty-rose timeline nodes (774, 922, 1070 at y=338) -->
+            <circle cx="774" cy="338" r="10.5" fill="none" stroke="#C45B84" stroke-width="2.2" class="ill-ring"/>
+            <circle cx="922" cy="338" r="10.5" fill="none" stroke="#1B6B72" stroke-width="2.2" class="ill-ring ill-ring-d1"/>
+            <circle cx="1070" cy="338" r="10.5" fill="none" stroke="#226E5B" stroke-width="2.2" class="ill-ring ill-ring-d2"/>
 
-            <!-- Output Icon 1: Welcoming open doorway warm light pulse (778..797, 224..299) -->
-            <rect x="777" y="224" width="20" height="74" rx="4" fill="#fff4c2" class="ill-card-glow"/>
+            <!-- Output Icon 1: Welcoming sanctuary open doorway blush light pulse (778..800, 214..302) -->
+            <rect x="778" y="216" width="22" height="84" rx="5" fill="#FCECF2" class="ill-card-glow"/>
 
-            <!-- Output Icon 2: Balanced calendar subtle highlight (878,214–965,300) -->
-            <rect x="884" y="220" width="76" height="74" rx="6" fill="#edf6f8" stroke="#155e75" stroke-width="1.8" class="ill-card-glow ill-card-glow-2"/>
+            <!-- Output Icon 2: Balanced weekly calendar subtle highlight (868,206–976,304) -->
+            <rect x="874" y="212" width="96" height="86" rx="8" fill="#EBF7F7" stroke="#1B6B72" stroke-width="1.6" class="ill-card-glow ill-card-glow-2"/>
 
-            <!-- Output Icon 3: Glowing sage privacy shield (1069,258) & exact sparkles -->
-            <circle cx="1069" cy="258" r="34" fill="none" stroke="#2f6f55" stroke-width="3" class="ill-ring"/>
-            <circle cx="1108" cy="212" r="5" fill="#ffe082" class="ill-twinkle"/>
-            <circle cx="1119" cy="232" r="4" fill="#ffe082" class="ill-twinkle ill-twinkle-2"/>
-            <circle cx="1028" cy="290" r="4.5" fill="#ffe082" class="ill-twinkle ill-twinkle-3"/>
+            <!-- Output Icon 3: Glowing seafoam privacy shield (1070,255) & exact sparkles -->
+            <circle cx="1070" cy="255" r="32" fill="none" stroke="#226E5B" stroke-width="2.6" class="ill-ring"/>
+            <circle cx="1114" cy="217" r="4.5" fill="#F3CADB" class="ill-twinkle"/>
+            <circle cx="1022" cy="225" r="4" fill="#F3CADB" class="ill-twinkle ill-twinkle-2"/>
+            <circle cx="1120" cy="270" r="4" fill="#D9F0F0" class="ill-twinkle ill-twinkle-3"/>
           </svg>
         </div>
       </div>
@@ -2363,34 +2369,34 @@
         <div class="diagram-caption">4-Step Calm Enquiry-to-Booking Rhythm (Human-Reviewed at Every Step)</div>
         <svg viewBox="0 0 640 84" role="img" aria-label="4-step calm enquiry flow: 11 PM Enquiry, Same-Day Warm Draft, 3 Calendar Intro Slots, Gentle 48h Check-In">
           <g class="svg-step-card svg-step-1">
-            <rect x="4" y="10" width="142" height="64" rx="8" fill="#edf6f8" stroke="#b5dfe5"/>
-            <text x="75" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#155e75">Step 1</text>
-            <text x="75" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">11 PM Enquiry</text>
-            <text x="75" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Website or directory</text>
+            <rect x="4" y="10" width="142" height="64" rx="8" fill="#F1F7F7" stroke="#BFE2E3"/>
+            <text x="75" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#1B6B72">Step 1</text>
+            <text x="75" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#1F2E32">11 PM Enquiry</text>
+            <text x="75" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Website or directory</text>
           </g>
-          <line x1="149" y1="42" x2="168" y2="42" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
+          <line x1="149" y1="42" x2="168" y2="42" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
 
           <g class="svg-step-card svg-step-2">
-            <rect x="172" y="10" width="142" height="64" rx="8" fill="#ffe4ef" stroke="#f7bdd7"/>
-            <text x="243" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#5c1033">Step 2</text>
-            <text x="243" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">Warm Gmail Draft</text>
-            <text x="243" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Fees, warmth, privacy</text>
+            <rect x="172" y="10" width="142" height="64" rx="8" fill="#FCECF2" stroke="#F3CADB"/>
+            <text x="243" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#6A2340">Step 2</text>
+            <text x="243" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#1F2E32">Warm Gmail Draft</text>
+            <text x="243" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Fees, warmth, privacy</text>
           </g>
-          <line x1="317" y1="42" x2="336" y2="42" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
+          <line x1="317" y1="42" x2="336" y2="42" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#arr-teal)"/>
 
           <g class="svg-step-card svg-step-3">
-            <rect x="340" y="10" width="142" height="64" rx="8" fill="#edf6f8" stroke="#b5dfe5"/>
-            <text x="411" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#155e75">Step 3</text>
-            <text x="411" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">3 Intro-Call Slots</text>
-            <text x="411" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Pulled from Calendar</text>
+            <rect x="340" y="10" width="142" height="64" rx="8" fill="#F1F7F7" stroke="#BFE2E3"/>
+            <text x="411" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#1B6B72">Step 3</text>
+            <text x="411" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#1F2E32">3 Intro-Call Slots</text>
+            <text x="411" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Pulled from Calendar</text>
           </g>
-          <line x1="485" y1="42" x2="504" y2="42" stroke="#137333" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
+          <line x1="485" y1="42" x2="504" y2="42" stroke="#226E5B" stroke-width="1.8" class="svg-flow-green" marker-end="url(#arr-sage)"/>
 
           <g class="svg-step-card svg-step-4">
-            <rect x="508" y="10" width="128" height="64" rx="8" fill="#e6f4ea" stroke="#137333" stroke-width="1.5"/>
-            <text x="572" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#137333">✓ Step 4</text>
-            <text x="572" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#0f172a">48h Gentle Nudge</text>
-            <text x="572" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#137333">/schedule or waitlist</text>
+            <rect x="508" y="10" width="128" height="64" rx="8" fill="#E7F5F0" stroke="#226E5B" stroke-width="1.5"/>
+            <text x="572" y="32" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#226E5B">✓ Step 4</text>
+            <text x="572" y="48" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.5" font-weight="600" fill="#1F2E32">48h Gentle Nudge</text>
+            <text x="572" y="63" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#226E5B">/schedule or waitlist</text>
           </g>
         </svg>
       </div>
@@ -2509,67 +2515,67 @@
       </div>
       <svg id="burnoutDemoSvg" viewBox="0 0 640 228" role="img" aria-label="Live interactive mockup of Burnout_Self_Check.html with 3 animated sliders, 4 stress-balance bars, privacy badge, and Book 15-Min Intro Call button">
         <!-- Browser Frame -->
-        <rect x="8" y="6" width="624" height="216" rx="12" fill="#ffffff" stroke="#b5dfe5" stroke-width="1.6"/>
+        <rect x="8" y="6" width="624" height="216" rx="12" fill="#ffffff" stroke="#BFE2E3" stroke-width="1.6"/>
         <!-- Top Chrome Bar -->
-        <rect x="8" y="6" width="624" height="32" rx="12" fill="#edf6f8"/>
-        <rect x="8" y="24" width="624" height="14" fill="#edf6f8"/>
-        <line x1="8" y1="38" x2="632" y2="38" stroke="#d6e4e8" stroke-width="1"/>
-        <circle cx="26" cy="22" r="4.5" fill="#EA4335"/>
-        <circle cx="40" cy="22" r="4.5" fill="#FBBC04"/>
-        <circle cx="54" cy="22" r="4.5" fill="#34A853"/>
-        <rect x="74" y="13" width="328" height="18" rx="9" fill="#ffffff" stroke="#d6e4e8"/>
-        <text x="88" y="25" font-family="Roboto Mono,monospace" font-size="9" fill="#475569">Burnout_Self_Check.html  •  100% Private (No Data Saved)</text>
-        <rect x="492" y="12" width="128" height="20" rx="10" fill="#155e75"/>
+        <rect x="8" y="6" width="624" height="32" rx="12" fill="#F1F7F7"/>
+        <rect x="8" y="24" width="624" height="14" fill="#F1F7F7"/>
+        <line x1="8" y1="38" x2="632" y2="38" stroke="#DFE8E8" stroke-width="1"/>
+        <circle cx="26" cy="22" r="4.5" fill="#D985A6"/>
+        <circle cx="40" cy="22" r="4.5" fill="#E5B97C"/>
+        <circle cx="54" cy="22" r="4.5" fill="#6CBAB9"/>
+        <rect x="74" y="13" width="328" height="18" rx="9" fill="#ffffff" stroke="#DFE8E8"/>
+        <text x="88" y="25" font-family="Roboto Mono,monospace" font-size="9" fill="#4F6368">Burnout_Self_Check.html  •  100% Private (No Data Saved)</text>
+        <rect x="492" y="12" width="128" height="20" rx="10" fill="#1B6B72"/>
         <text x="556" y="25" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#ffffff">Book 15-Min Intro Call</text>
 
         <!-- Left Sliders Panel -->
-        <rect x="22" y="48" width="236" height="148" rx="10" fill="#f7fbfc" stroke="#d6e4e8"/>
-        <text x="36" y="68" font-family="DM Sans,sans-serif" font-size="10.5" font-weight="600" fill="#155e75">2-Minute Gentle Check-In</text>
+        <rect x="22" y="48" width="236" height="148" rx="10" fill="#FAF8F7" stroke="#DFE8E8"/>
+        <text x="36" y="68" font-family="DM Sans,sans-serif" font-size="10.5" font-weight="600" fill="#1B6B72">2-Minute Gentle Check-In</text>
 
         <!-- Slider 1: Sleep & Rest Recovery -->
-        <text x="36" y="89" font-family="Roboto,sans-serif" font-size="10" font-weight="500" fill="#0f172a">Sleep &amp; Rest Recovery</text>
-        <text id="boSleepVal" x="244" y="89" text-anchor="end" font-family="Roboto Mono,monospace" font-size="10" font-weight="600" fill="#155e75">4 / 10</text>
-        <rect x="36" y="96" width="208" height="5" rx="2.5" fill="#cef2f0"/>
-        <rect id="boSleepFill" class="burnout-fill" x="36" y="96" width="83" height="5" rx="2.5" fill="#155e75"/>
-        <circle id="boSleepKnob" class="burnout-knob" cx="119" cy="98.5" r="6" fill="#ffffff" stroke="#155e75" stroke-width="2.2"/>
+        <text x="36" y="89" font-family="Roboto,sans-serif" font-size="10" font-weight="500" fill="#1F2E32">Sleep &amp; Rest Recovery</text>
+        <text id="boSleepVal" x="244" y="89" text-anchor="end" font-family="Roboto Mono,monospace" font-size="10" font-weight="600" fill="#1B6B72">4 / 10</text>
+        <rect x="36" y="96" width="208" height="5" rx="2.5" fill="#D9F0F0"/>
+        <rect id="boSleepFill" class="burnout-fill" x="36" y="96" width="83" height="5" rx="2.5" fill="#1B6B72"/>
+        <circle id="boSleepKnob" class="burnout-knob" cx="119" cy="98.5" r="6" fill="#ffffff" stroke="#1B6B72" stroke-width="2.2"/>
 
         <!-- Slider 2: Daily Mental Load (Expressive Rose Pink) -->
-        <text x="36" y="125" font-family="Roboto,sans-serif" font-size="10" font-weight="500" fill="#0f172a">Daily Mental Load</text>
-        <text id="boLoadVal" x="244" y="125" text-anchor="end" font-family="Roboto Mono,monospace" font-size="10" font-weight="600" fill="#be185d">8 / 10</text>
-        <rect x="36" y="132" width="208" height="5" rx="2.5" fill="#ffe4ef"/>
-        <rect id="boLoadFill" class="burnout-fill" x="36" y="132" width="166" height="5" rx="2.5" fill="#ff7eb6"/>
-        <circle id="boLoadKnob" class="burnout-knob" cx="202" cy="134.5" r="6" fill="#ffffff" stroke="#be185d" stroke-width="2.2"/>
+        <text x="36" y="125" font-family="Roboto,sans-serif" font-size="10" font-weight="500" fill="#1F2E32">Daily Mental Load</text>
+        <text id="boLoadVal" x="244" y="125" text-anchor="end" font-family="Roboto Mono,monospace" font-size="10" font-weight="600" fill="#9A3D63">8 / 10</text>
+        <rect x="36" y="132" width="208" height="5" rx="2.5" fill="#FCECF2"/>
+        <rect id="boLoadFill" class="burnout-fill" x="36" y="132" width="166" height="5" rx="2.5" fill="#C45B84"/>
+        <circle id="boLoadKnob" class="burnout-knob" cx="202" cy="134.5" r="6" fill="#ffffff" stroke="#9A3D63" stroke-width="2.2"/>
 
         <!-- Slider 3: Space to Switch Off -->
-        <text x="36" y="161" font-family="Roboto,sans-serif" font-size="10" font-weight="500" fill="#0f172a">Space to Switch Off</text>
-        <text id="boSpaceVal" x="244" y="161" text-anchor="end" font-family="Roboto Mono,monospace" font-size="10" font-weight="600" fill="#155e75">3 / 10</text>
-        <rect x="36" y="168" width="208" height="5" rx="2.5" fill="#cef2f0"/>
-        <rect id="boSpaceFill" class="burnout-fill" x="36" y="168" width="62" height="5" rx="2.5" fill="#155e75"/>
-        <circle id="boSpaceKnob" class="burnout-knob" cx="98" cy="170.5" r="6" fill="#ffffff" stroke="#155e75" stroke-width="2.2"/>
+        <text x="36" y="161" font-family="Roboto,sans-serif" font-size="10" font-weight="500" fill="#1F2E32">Space to Switch Off</text>
+        <text id="boSpaceVal" x="244" y="161" text-anchor="end" font-family="Roboto Mono,monospace" font-size="10" font-weight="600" fill="#1B6B72">3 / 10</text>
+        <rect x="36" y="168" width="208" height="5" rx="2.5" fill="#D9F0F0"/>
+        <rect id="boSpaceFill" class="burnout-fill" x="36" y="168" width="62" height="5" rx="2.5" fill="#1B6B72"/>
+        <circle id="boSpaceKnob" class="burnout-knob" cx="98" cy="170.5" r="6" fill="#ffffff" stroke="#1B6B72" stroke-width="2.2"/>
 
         <!-- Right Status Cards -->
-        <rect id="boStatusBg" x="272" y="48" width="346" height="44" rx="8" fill="#ffe4ef" stroke="#f7bdd7"/>
-        <text x="286" y="65" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#5c1033">Current Load</text>
-        <text id="boStatusVal" x="286" y="82" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#0f172a">Elevated Strain</text>
-        <line x1="428" y1="56" x2="428" y2="84" stroke="#f7bdd7" stroke-width="1.2"/>
-        <text x="442" y="65" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#155e75">Gentle Next Step</text>
-        <text id="boStepVal" x="442" y="82" font-family="DM Sans,sans-serif" font-size="12.2" font-weight="600" fill="#0f172a">2-Min Reset + Intro Call</text>
+        <rect id="boStatusBg" x="272" y="48" width="346" height="44" rx="8" fill="#FCECF2" stroke="#F3CADB"/>
+        <text x="286" y="65" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#6A2340">Current Load</text>
+        <text id="boStatusVal" x="286" y="82" font-family="DM Sans,sans-serif" font-size="13" font-weight="700" fill="#1F2E32">Elevated Strain</text>
+        <line x1="428" y1="56" x2="428" y2="84" stroke="#F3CADB" stroke-width="1.2"/>
+        <text x="442" y="65" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#1B6B72">Gentle Next Step</text>
+        <text id="boStepVal" x="442" y="82" font-family="DM Sans,sans-serif" font-size="12.2" font-weight="600" fill="#1F2E32">2-Min Reset + Intro Call</text>
 
         <!-- 4 Live Balance Bars Area -->
-        <rect x="272" y="100" width="346" height="96" rx="8" fill="#ffffff" stroke="#d6e4e8"/>
-        <text x="286" y="116" font-family="DM Sans,sans-serif" font-size="9.8" font-weight="600" fill="#475569">Current Reserve Profile (Higher = Steadier Reserve)</text>
+        <rect x="272" y="100" width="346" height="96" rx="8" fill="#ffffff" stroke="#DFE8E8"/>
+        <text x="286" y="116" font-family="DM Sans,sans-serif" font-size="9.8" font-weight="600" fill="#4F6368">Current Reserve Profile (Higher = Steadier Reserve)</text>
         <!-- Baseline y=176, max height 50 -->
-        <rect id="boBar0" class="burnout-bar" x="298" y="155" width="54" height="21" rx="5" fill="#155e75"/>
-        <rect id="boBar1" class="burnout-bar" x="378" y="159" width="54" height="17" rx="5" fill="#34d5d0"/>
-        <rect id="boBar2" class="burnout-bar" x="458" y="157" width="54" height="19" rx="5" fill="#ff7eb6"/>
-        <rect id="boBar3" class="burnout-bar" x="538" y="153" width="54" height="23" rx="5" fill="#137333" opacity="0.85"/>
-        <text x="325" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Rest</text>
-        <text x="405" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Calm</text>
-        <text x="485" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Boundaries</text>
-        <text x="565" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Energy</text>
+        <rect id="boBar0" class="burnout-bar" x="298" y="155" width="54" height="21" rx="5" fill="#1B6B72"/>
+        <rect id="boBar1" class="burnout-bar" x="378" y="159" width="54" height="17" rx="5" fill="#6CBAB9"/>
+        <rect id="boBar2" class="burnout-bar" x="458" y="157" width="54" height="19" rx="5" fill="#C45B84"/>
+        <rect id="boBar3" class="burnout-bar" x="538" y="153" width="54" height="23" rx="5" fill="#226E5B" opacity="0.85"/>
+        <text x="325" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Rest</text>
+        <text x="405" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Calm</text>
+        <text x="485" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Boundaries</text>
+        <text x="565" y="190" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Energy</text>
 
         <!-- Bottom Privacy & Ethical Disclaimer Inside Mockup -->
-        <text x="320" y="213" text-anchor="middle" font-family="Roboto,sans-serif" font-size="8.8" fill="#64748b">For personal reflection only (not a clinical diagnosis) • Runs 100% privately in your browser • Print to PDF</text>
+        <text x="320" y="213" text-anchor="middle" font-family="Roboto,sans-serif" font-size="8.8" fill="#5F747A">For personal reflection only (not a clinical diagnosis) • Runs 100% privately in your browser • Print to PDF</text>
       </svg>
     </div>
 
@@ -2668,41 +2674,41 @@
     <div class="diagram-wrap">
       <div class="diagram-caption">Visual Rhythm: A Calm Week of Practice Growth &amp; Admin Autopilot (All Draft-Only)</div>
       <svg viewBox="0 0 640 112" role="img" aria-label="Weekly autopilot timeline: Weekdays 8 AM Enquiry Triage, Mondays 9 AM Week & Caseload Check, Wednesdays 1 PM Visibility Content Seeds, Fridays 2:30 PM Follow-Ups & Referrals">
-        <line x1="48" y1="30" x2="592" y2="30" stroke="#b5dfe5" stroke-width="3" stroke-linecap="round"/>
-        <line x1="80" y1="30" x2="560" y2="30" stroke="#155e75" stroke-width="2.5" stroke-linecap="round" class="svg-flow-slow" opacity="0.55"/>
-        <circle cx="80" cy="30" r="5" fill="#34d5d0" class="svg-timeline-bead"/>
+        <line x1="48" y1="30" x2="592" y2="30" stroke="#BFE2E3" stroke-width="3" stroke-linecap="round"/>
+        <line x1="80" y1="30" x2="560" y2="30" stroke="#1B6B72" stroke-width="2.5" stroke-linecap="round" class="svg-flow-slow" opacity="0.55"/>
+        <circle cx="80" cy="30" r="5" fill="#6CBAB9" class="svg-timeline-bead"/>
 
         <g class="svg-node-beat svg-nb-1">
-          <circle cx="80" cy="30" r="11" fill="#155e75" stroke="#155e75" stroke-width="2"/>
+          <circle cx="80" cy="30" r="11" fill="#1B6B72" stroke="#1B6B72" stroke-width="2"/>
           <text x="80" y="34" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#ffffff">1</text>
         </g>
-        <text x="80" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#155e75">Weekdays 8:00 AM</text>
-        <text x="80" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#0f172a">Enquiry Triage</text>
-        <text x="80" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Warm drafts + 3 slots</text>
+        <text x="80" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#1B6B72">Weekdays 8:00 AM</text>
+        <text x="80" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#1F2E32">Enquiry Triage</text>
+        <text x="80" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Warm drafts + 3 slots</text>
 
         <g class="svg-node-beat svg-nb-2">
-          <circle cx="240" cy="30" r="11" fill="#155e75" stroke="#155e75" stroke-width="2"/>
+          <circle cx="240" cy="30" r="11" fill="#1B6B72" stroke="#1B6B72" stroke-width="2"/>
           <text x="240" y="34" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#ffffff">2</text>
         </g>
-        <text x="240" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#155e75">Mondays 9:00 AM</text>
-        <text x="240" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#0f172a">Diary &amp; Buffers</text>
-        <text x="240" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">15-min gaps &amp; open slots</text>
+        <text x="240" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#1B6B72">Mondays 9:00 AM</text>
+        <text x="240" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#1F2E32">Diary &amp; Buffers</text>
+        <text x="240" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">15-min gaps &amp; open slots</text>
 
         <g class="svg-node-beat svg-nb-3">
-          <circle cx="400" cy="30" r="11" fill="#155e75" stroke="#155e75" stroke-width="2"/>
+          <circle cx="400" cy="30" r="11" fill="#1B6B72" stroke="#1B6B72" stroke-width="2"/>
           <text x="400" y="34" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#ffffff">3</text>
         </g>
-        <text x="400" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#155e75">Wednesdays 1:00 PM</text>
-        <text x="400" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#0f172a">Visibility Seeds</text>
-        <text x="400" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">Walk voice &rarr; carousel</text>
+        <text x="400" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#1B6B72">Wednesdays 1:00 PM</text>
+        <text x="400" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#1F2E32">Visibility Seeds</text>
+        <text x="400" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">Walk voice &rarr; carousel</text>
 
         <g class="svg-node-beat svg-nb-4">
-          <circle cx="560" cy="30" r="11" fill="#137333" stroke="#137333" stroke-width="2"/>
+          <circle cx="560" cy="30" r="11" fill="#226E5B" stroke="#226E5B" stroke-width="2"/>
           <text x="560" y="34" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#ffffff">✓</text>
         </g>
-        <text x="560" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#137333">Fridays 2:30 PM</text>
-        <text x="560" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#0f172a">Follow-Ups &amp; GPs</text>
-        <text x="560" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">48h nudges + 2 referrals</text>
+        <text x="560" y="57" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#226E5B">Fridays 2:30 PM</text>
+        <text x="560" y="74" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11.2" font-weight="600" fill="#1F2E32">Follow-Ups &amp; GPs</text>
+        <text x="560" y="89" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">48h nudges + 2 referrals</text>
       </svg>
     </div>
 
@@ -2741,64 +2747,64 @@
       <p>Splits your online presence across 3 parallel specialist tracks—plus an independent <strong>@ethics-verifier</strong> who audits every single suggested headline and call-to-action against IACP / IAHIP / PSI codes and Irish GDPR before you see the final action pack.</p>
 
       <!-- Animated SVG Diagram #6: Therapist /swarm with @ethics-verifier -->
-      <div class="diagram-wrap" style="background: #f7fbfc;">
+      <div class="diagram-wrap" style="background: #FAF8F7;">
         <div class="diagram-caption">How a /swarm Audits Your Practice Growth Ethically</div>
         <svg viewBox="0 0 640 245" role="img" aria-label="Diagram showing an Antigravity Swarm auditing a therapist's website and directory profiles with @positioning, @local-seo, @conversion, and independent @ethics-verifier">
           <defs>
             <marker id="sw-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#155e75"/>
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#1B6B72"/>
             </marker>
             <marker id="sw-sage" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-              <path d="M 0 1 L 10 5 L 0 9 z" fill="#137333"/>
+              <path d="M 0 1 L 10 5 L 0 9 z" fill="#226E5B"/>
             </marker>
           </defs>
-          <rect x="10" y="72" width="118" height="96" rx="10" fill="#155e75"/>
-          <text x="69" y="96" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#cef2f0">Coordinator</text>
+          <rect x="10" y="72" width="118" height="96" rx="10" fill="#1B6B72"/>
+          <text x="69" y="96" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#D9F0F0">Coordinator</text>
           <text x="69" y="116" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="13" font-weight="600" fill="#ffffff">Your Chat</text>
           <text x="69" y="135" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#ffffff">Splits website &amp; bios</text>
           <text x="69" y="150" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#ffffff">into specialist tracks</text>
 
-          <path d="M 130 105 C 155 105, 155 44, 182 44" fill="none" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#sw-teal)"/>
-          <line x1="130" y1="120" x2="182" y2="120" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#sw-teal)"/>
-          <path d="M 130 135 C 155 135, 155 196, 182 196" fill="none" stroke="#155e75" stroke-width="1.8" class="svg-flow" marker-end="url(#sw-teal)"/>
+          <path d="M 130 105 C 155 105, 155 44, 182 44" fill="none" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#sw-teal)"/>
+          <line x1="130" y1="120" x2="182" y2="120" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#sw-teal)"/>
+          <path d="M 130 135 C 155 135, 155 196, 182 196" fill="none" stroke="#1B6B72" stroke-width="1.8" class="svg-flow" marker-end="url(#sw-teal)"/>
 
-          <rect x="176" y="8" width="218" height="229" rx="12" fill="#edf6f8" stroke="#b5dfe5" stroke-dasharray="5 3"/>
-          <text x="285" y="25" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#155e75">Shared Team Board (@mentions)</text>
+          <rect x="176" y="8" width="218" height="229" rx="12" fill="#F1F7F7" stroke="#BFE2E3" stroke-dasharray="5 3"/>
+          <text x="285" y="25" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10" font-weight="600" fill="#1B6B72">Shared Team Board (@mentions)</text>
 
           <g class="svg-pulse svg-pulse-d1">
-            <rect x="188" y="34" width="194" height="52" rx="8" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-            <circle cx="370" cy="46" r="3.5" fill="#34d5d0" class="svg-dot-live"/>
-            <text x="200" y="53" font-family="Roboto Mono,monospace" font-size="11" font-weight="600" fill="#155e75">@positioning</text>
-            <text x="200" y="69" font-family="Roboto,sans-serif" font-size="10.2" fill="#475569">11 PM warmth &amp; first-session clarity</text>
+            <rect x="188" y="34" width="194" height="52" rx="8" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+            <circle cx="370" cy="46" r="3.5" fill="#6CBAB9" class="svg-dot-live"/>
+            <text x="200" y="53" font-family="Roboto Mono,monospace" font-size="11" font-weight="600" fill="#1B6B72">@positioning</text>
+            <text x="200" y="69" font-family="Roboto,sans-serif" font-size="10.2" fill="#4F6368">11 PM warmth &amp; first-session clarity</text>
           </g>
 
           <g class="svg-pulse svg-pulse-d2">
-            <rect x="188" y="96" width="194" height="52" rx="8" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-            <circle cx="370" cy="108" r="3.5" fill="#34d5d0" class="svg-dot-live"/>
-            <text x="200" y="115" font-family="Roboto Mono,monospace" font-size="11" font-weight="600" fill="#155e75">@local-seo</text>
-            <text x="200" y="131" font-family="Roboto,sans-serif" font-size="10.2" fill="#475569">Irish town/county search &amp; FAQs</text>
+            <rect x="188" y="96" width="194" height="52" rx="8" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+            <circle cx="370" cy="108" r="3.5" fill="#6CBAB9" class="svg-dot-live"/>
+            <text x="200" y="115" font-family="Roboto Mono,monospace" font-size="11" font-weight="600" fill="#1B6B72">@local-seo</text>
+            <text x="200" y="131" font-family="Roboto,sans-serif" font-size="10.2" fill="#4F6368">Irish town/county search &amp; FAQs</text>
           </g>
 
           <g class="svg-pulse svg-pulse-d3">
-            <rect x="188" y="158" width="194" height="52" rx="8" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-            <circle cx="370" cy="170" r="3.5" fill="#34d5d0" class="svg-dot-live"/>
-            <text x="200" y="177" font-family="Roboto Mono,monospace" font-size="11" font-weight="600" fill="#155e75">@conversion</text>
-            <text x="200" y="193" font-family="Roboto,sans-serif" font-size="10.2" fill="#475569">Frictionless intro-call &amp; mobile flow</text>
+            <rect x="188" y="158" width="194" height="52" rx="8" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+            <circle cx="370" cy="170" r="3.5" fill="#6CBAB9" class="svg-dot-live"/>
+            <text x="200" y="177" font-family="Roboto Mono,monospace" font-size="11" font-weight="600" fill="#1B6B72">@conversion</text>
+            <text x="200" y="193" font-family="Roboto,sans-serif" font-size="10.2" fill="#4F6368">Frictionless intro-call &amp; mobile flow</text>
           </g>
 
-          <text x="285" y="228" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#475569">All 3 audit in parallel with fresh eyes</text>
+          <text x="285" y="228" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.5" fill="#4F6368">All 3 audit in parallel with fresh eyes</text>
 
-          <path d="M 384 60 C 410 60, 410 105, 434 105" fill="none" stroke="#137333" stroke-width="1.8" class="svg-flow-green" marker-end="url(#sw-sage)"/>
-          <line x1="384" y1="122" x2="434" y2="122" stroke="#137333" stroke-width="1.8" class="svg-flow-green" marker-end="url(#sw-sage)"/>
-          <path d="M 384 184 C 410 184, 410 139, 434 139" fill="none" stroke="#137333" stroke-width="1.8" class="svg-flow-green" marker-end="url(#sw-sage)"/>
+          <path d="M 384 60 C 410 60, 410 105, 434 105" fill="none" stroke="#226E5B" stroke-width="1.8" class="svg-flow-green" marker-end="url(#sw-sage)"/>
+          <line x1="384" y1="122" x2="434" y2="122" stroke="#226E5B" stroke-width="1.8" class="svg-flow-green" marker-end="url(#sw-sage)"/>
+          <path d="M 384 184 C 410 184, 410 139, 434 139" fill="none" stroke="#226E5B" stroke-width="1.8" class="svg-flow-green" marker-end="url(#sw-sage)"/>
 
-          <rect x="436" y="60" width="198" height="124" rx="13" fill="none" stroke="#34a853" stroke-width="2" class="svg-halo"/>
-          <rect x="440" y="64" width="190" height="116" rx="10" fill="#e6f4ea" stroke="#137333" stroke-width="2"/>
-          <text x="535" y="88" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10.2" font-weight="600" fill="#137333">✓ Independent Ethics Gate</text>
-          <text x="535" y="108" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="12" font-weight="600" fill="#0f172a">@ethics-verifier</text>
-          <text x="535" y="128" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#0f172a">Checks IACP / IAHIP / PSI rules,</text>
-          <text x="535" y="143" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#0f172a">GDPR, zero hype &amp; crisis links</text>
-          <rect x="458" y="153" width="154" height="19" rx="9" fill="#137333"/>
+          <rect x="436" y="60" width="198" height="124" rx="13" fill="none" stroke="#4E9C87" stroke-width="2" class="svg-halo"/>
+          <rect x="440" y="64" width="190" height="116" rx="10" fill="#E7F5F0" stroke="#226E5B" stroke-width="2"/>
+          <text x="535" y="88" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="10.2" font-weight="600" fill="#226E5B">✓ Independent Ethics Gate</text>
+          <text x="535" y="108" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="12" font-weight="600" fill="#1F2E32">@ethics-verifier</text>
+          <text x="535" y="128" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#1F2E32">Checks IACP / IAHIP / PSI rules,</text>
+          <text x="535" y="143" text-anchor="middle" font-family="Roboto,sans-serif" font-size="10.2" fill="#1F2E32">GDPR, zero hype &amp; crisis links</text>
+          <rect x="458" y="153" width="154" height="19" rx="9" fill="#226E5B"/>
           <text x="535" y="166" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#ffffff">Delivers Verified Action Pack</text>
         </svg>
       </div>
@@ -2816,63 +2822,63 @@
     <div class="diagram-wrap">
       <div class="diagram-caption">Visual Map: Choosing Between the 4 Power Modes</div>
       <svg viewBox="0 0 640 162" role="img" aria-label="Visual comparison of /automation, /run-workflow, /boost, and /swarm for therapists">
-        <rect x="4" y="6" width="150" height="150" rx="10" fill="#edf6f8" stroke="#b5dfe5"/>
-        <text x="79" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#155e75">/automation</text>
-        <circle cx="79" cy="68" r="22" fill="#ffffff" stroke="#155e75" stroke-width="2"/>
-        <line x1="79" y1="68" x2="79" y2="54" stroke="#155e75" stroke-width="2.2" stroke-linecap="round" class="svg-clock-min"/>
-        <line x1="79" y1="68" x2="89" y2="68" stroke="#155e75" stroke-width="2.2" stroke-linecap="round" class="svg-clock-hr"/>
-        <circle cx="79" cy="68" r="2.2" fill="#155e75"/>
-        <text x="79" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#0f172a">On a Schedule</text>
-        <text x="79" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">8 AM enquiry drafts</text>
-        <text x="79" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">&amp; Friday nudges</text>
+        <rect x="4" y="6" width="150" height="150" rx="10" fill="#F1F7F7" stroke="#BFE2E3"/>
+        <text x="79" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#1B6B72">/automation</text>
+        <circle cx="79" cy="68" r="22" fill="#ffffff" stroke="#1B6B72" stroke-width="2"/>
+        <line x1="79" y1="68" x2="79" y2="54" stroke="#1B6B72" stroke-width="2.2" stroke-linecap="round" class="svg-clock-min"/>
+        <line x1="79" y1="68" x2="89" y2="68" stroke="#1B6B72" stroke-width="2.2" stroke-linecap="round" class="svg-clock-hr"/>
+        <circle cx="79" cy="68" r="2.2" fill="#1B6B72"/>
+        <text x="79" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#1F2E32">On a Schedule</text>
+        <text x="79" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">8 AM enquiry drafts</text>
+        <text x="79" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">&amp; Friday nudges</text>
 
-        <rect x="164" y="6" width="150" height="150" rx="10" fill="#edf6f8" stroke="#b5dfe5"/>
-        <text x="239" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#155e75">/run-workflow</text>
-        <rect x="184" y="50" width="24" height="30" rx="3" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-        <rect x="190" y="55" width="24" height="30" rx="3" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-        <rect x="196" y="60" width="24" height="30" rx="3" fill="#ffffff" stroke="#155e75" stroke-width="1.5"/>
-        <line x1="224" y1="72" x2="254" y2="72" stroke="#155e75" stroke-width="2.2" class="svg-flow" marker-end="url(#arr-teal)"/>
-        <rect x="260" y="54" width="38" height="34" rx="4" fill="#e6f4ea" stroke="#137333" stroke-width="1.5" class="svg-pulse"/>
-        <line x1="266" y1="64" x2="292" y2="64" stroke="#137333" stroke-width="1.5"/>
-        <line x1="266" y1="72" x2="292" y2="72" stroke="#137333" stroke-width="1.5"/>
-        <line x1="266" y1="80" x2="292" y2="80" stroke="#137333" stroke-width="1.5"/>
-        <text x="239" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#0f172a">Batch Lists &amp; Docs</text>
-        <text x="239" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">Local GP/HR sheets</text>
-        <text x="239" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">&amp; handout checks</text>
+        <rect x="164" y="6" width="150" height="150" rx="10" fill="#F1F7F7" stroke="#BFE2E3"/>
+        <text x="239" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#1B6B72">/run-workflow</text>
+        <rect x="184" y="50" width="24" height="30" rx="3" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+        <rect x="190" y="55" width="24" height="30" rx="3" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+        <rect x="196" y="60" width="24" height="30" rx="3" fill="#ffffff" stroke="#1B6B72" stroke-width="1.5"/>
+        <line x1="224" y1="72" x2="254" y2="72" stroke="#1B6B72" stroke-width="2.2" class="svg-flow" marker-end="url(#arr-teal)"/>
+        <rect x="260" y="54" width="38" height="34" rx="4" fill="#E7F5F0" stroke="#226E5B" stroke-width="1.5" class="svg-pulse"/>
+        <line x1="266" y1="64" x2="292" y2="64" stroke="#226E5B" stroke-width="1.5"/>
+        <line x1="266" y1="72" x2="292" y2="72" stroke="#226E5B" stroke-width="1.5"/>
+        <line x1="266" y1="80" x2="292" y2="80" stroke="#226E5B" stroke-width="1.5"/>
+        <text x="239" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#1F2E32">Batch Lists &amp; Docs</text>
+        <text x="239" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">Local GP/HR sheets</text>
+        <text x="239" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">&amp; handout checks</text>
 
-        <rect x="324" y="6" width="150" height="150" rx="10" fill="#ffe4ef" stroke="#f7bdd7"/>
-        <text x="399" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#5c1033">/boost</text>
+        <rect x="324" y="6" width="150" height="150" rx="10" fill="#FCECF2" stroke="#F3CADB"/>
+        <text x="399" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#6A2340">/boost</text>
         <g class="svg-boost-a">
-          <rect x="350" y="46" width="98" height="20" rx="6" fill="#ffffff" stroke="#be185d"/>
-          <text x="399" y="60" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#5c1033">Draft &amp; Refine</text>
+          <rect x="350" y="46" width="98" height="20" rx="6" fill="#ffffff" stroke="#9A3D63"/>
+          <text x="399" y="60" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#6A2340">Draft &amp; Refine</text>
         </g>
         <g class="svg-boost-b">
-          <rect x="350" y="74" width="98" height="20" rx="6" fill="#155e75"/>
+          <rect x="350" y="74" width="98" height="20" rx="6" fill="#1B6B72"/>
           <text x="399" y="88" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="9.5" font-weight="600" fill="#ffffff">Check Tone &amp; Fit</text>
         </g>
-        <text x="399" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#0f172a">Depth on 1 Piece</text>
-        <text x="399" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">Workshop pitches &amp;</text>
-        <text x="399" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">sensitive policies</text>
+        <text x="399" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#1F2E32">Depth on 1 Piece</text>
+        <text x="399" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">Workshop pitches &amp;</text>
+        <text x="399" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">sensitive policies</text>
 
-        <rect x="484" y="6" width="152" height="150" rx="10" fill="#e6f4ea" stroke="#b8dfc3"/>
-        <text x="560" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#137333">/swarm</text>
-        <circle cx="520" cy="68" r="11" fill="#155e75"/>
-        <circle cx="558" cy="52" r="8" fill="#155e75" class="svg-pulse svg-pulse-d1"/>
-        <circle cx="558" cy="70" r="8" fill="#155e75" class="svg-pulse svg-pulse-d2"/>
-        <circle cx="558" cy="88" r="8" fill="#155e75" class="svg-pulse svg-pulse-d3"/>
+        <rect x="484" y="6" width="152" height="150" rx="10" fill="#E7F5F0" stroke="#BFE4D7"/>
+        <text x="560" y="28" text-anchor="middle" font-family="Roboto Mono,monospace" font-size="11.2" font-weight="600" fill="#226E5B">/swarm</text>
+        <circle cx="520" cy="68" r="11" fill="#1B6B72"/>
+        <circle cx="558" cy="52" r="8" fill="#1B6B72" class="svg-pulse svg-pulse-d1"/>
+        <circle cx="558" cy="70" r="8" fill="#1B6B72" class="svg-pulse svg-pulse-d2"/>
+        <circle cx="558" cy="88" r="8" fill="#1B6B72" class="svg-pulse svg-pulse-d3"/>
         <g class="svg-pulse svg-pulse-d4">
-          <circle cx="600" cy="68" r="12" fill="#137333"/>
+          <circle cx="600" cy="68" r="12" fill="#226E5B"/>
           <text x="600" y="72" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="12" font-weight="600" fill="#ffffff">✓</text>
         </g>
-        <line x1="531" y1="64" x2="549" y2="54" stroke="#155e75" stroke-width="1.5" class="svg-flow"/>
-        <line x1="531" y1="68" x2="549" y2="70" stroke="#155e75" stroke-width="1.5" class="svg-flow"/>
-        <line x1="531" y1="72" x2="549" y2="86" stroke="#155e75" stroke-width="1.5" class="svg-flow"/>
-        <line x1="566" y1="54" x2="588" y2="65" stroke="#137333" stroke-width="1.5" class="svg-flow-green"/>
-        <line x1="566" y1="70" x2="588" y2="68" stroke="#137333" stroke-width="1.5" class="svg-flow-green"/>
-        <line x1="566" y1="86" x2="588" y2="72" stroke="#137333" stroke-width="1.5" class="svg-flow-green"/>
-        <text x="560" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#0f172a">Breadth + Ethics</text>
-        <text x="560" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">Website/SEO audit +</text>
-        <text x="560" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#475569">@ethics-verifier</text>
+        <line x1="531" y1="64" x2="549" y2="54" stroke="#1B6B72" stroke-width="1.5" class="svg-flow"/>
+        <line x1="531" y1="68" x2="549" y2="70" stroke="#1B6B72" stroke-width="1.5" class="svg-flow"/>
+        <line x1="531" y1="72" x2="549" y2="86" stroke="#1B6B72" stroke-width="1.5" class="svg-flow"/>
+        <line x1="566" y1="54" x2="588" y2="65" stroke="#226E5B" stroke-width="1.5" class="svg-flow-green"/>
+        <line x1="566" y1="70" x2="588" y2="68" stroke="#226E5B" stroke-width="1.5" class="svg-flow-green"/>
+        <line x1="566" y1="86" x2="588" y2="72" stroke="#226E5B" stroke-width="1.5" class="svg-flow-green"/>
+        <text x="560" y="109" text-anchor="middle" font-family="DM Sans,sans-serif" font-size="11" font-weight="600" fill="#1F2E32">Breadth + Ethics</text>
+        <text x="560" y="126" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">Website/SEO audit +</text>
+        <text x="560" y="140" text-anchor="middle" font-family="Roboto,sans-serif" font-size="9.8" fill="#4F6368">@ethics-verifier</text>
       </svg>
     </div>
 
@@ -3314,7 +3320,7 @@
     const rect = anchorEl.getBoundingClientRect();
     const cx = rect.left + rect.width / 2;
     const cy = rect.top + rect.height / 2;
-    const colors = ['#155e75', '#34d5d0', '#ff7eb6', '#34A853', '#FBBC04'];
+    const colors = ['#1B6B72', '#6CBAB9', '#C45B84', '#6CBAB9', '#E5B97C'];
     for (let i = 0; i < 22; i++) {
       const p = document.createElement('span');
       p.className = 'm3-confetti';
@@ -3491,8 +3497,8 @@
       hi.style.transform = `translateY(${i * 21}px)`;
       rows.forEach((r, ri) => {
         const texts = r.querySelectorAll('text');
-        if (texts[0]) texts[0].setAttribute('fill', ri === i ? '#ffffff' : '#155e75');
-        if (texts[1]) texts[1].setAttribute('fill', ri === i ? '#ffffff' : '#475569');
+        if (texts[0]) texts[0].setAttribute('fill', ri === i ? '#ffffff' : '#1B6B72');
+        if (texts[1]) texts[1].setAttribute('fill', ri === i ? '#ffffff' : '#4F6368');
       });
     }
     setInterval(() => {
@@ -3514,7 +3520,7 @@
         space: '3 / 10', spaceW: 62,
         status: 'Elevated Strain',
         step: '2-Min Reset + Intro Call',
-        bg: '#ffe4ef', stroke: '#f7bdd7',
+        bg: '#FCECF2', stroke: '#F3CADB',
         bars: [21, 17, 19, 23]
       },
       {
@@ -3524,7 +3530,7 @@
         space: '1 / 10', spaceW: 22,
         status: 'High Burnout Signal',
         step: 'Pause & Talk It Through',
-        bg: '#fce8e6', stroke: '#f5bcb7',
+        bg: '#FDECEE', stroke: '#F5C6CE',
         bars: [11, 9, 10, 13]
       },
       {
@@ -3534,7 +3540,7 @@
         space: '7 / 10', spaceW: 146,
         status: 'Grounded & Steady',
         step: 'Keep Your Weekly Rhythm',
-        bg: '#e6f4ea', stroke: '#b8dfc3',
+        bg: '#E7F5F0', stroke: '#BFE4D7',
         bars: [41, 39, 37, 43]
       }
     ];
